@@ -1,0 +1,52 @@
+{
+  "id": "byzantines",
+  "name": "Bizantinos",
+  "icon": "🏛",
+  "region": "Europa / Ásia Menor",
+  "era": "Séc. IV–XV",
+  "tier": "A",
+  "type": "DLC",
+  "playstyle": ["Defesa", "Cataphract", "Fogo Grego"],
+  "stats": { "attack": 82, "eco": 85, "defense": 93 },
+  "history": "O Império Bizantino foi a continuação direta do Império Romano, sobrevivendo por mais de mil anos após a queda de Roma. Constantinopla, sua capital, foi a cidade mais rica e populosa da Europa medieval. Os Bizantinos eram famosos pelo Fogo Grego — uma arma incendiária de fórmula secreta que destruía navios e formações inimigas — e pelos Cataphractos, a cavalaria pesada mais blindada do mundo antigo. Em AoE4, são a civ de defesa ativa com o melhor counterplay do jogo.",
+  "advantages": [
+    { "icon": "🔥", "title": "Fogo Grego devastador", "description": "Unidades e catapultas com Fogo Grego causam dano em área e incendeiam inimigos. Especialmente letal contra navios e formações densas de infantaria." },
+    { "icon": "🏇", "title": "Cataphract — cavalaria ultra-blindada", "description": "Cataphractos têm a maior armadura de cavalaria do jogo. Praticamente imunes a flechas e spearmen sem upgrades específicos de counter." },
+    { "icon": "🛡", "title": "Tagmata — sistema de mercenários", "description": "Podem contratar mercenários (Tagmata) especializados que complementam perfeitamente o exército principal, criando flexibilidade tática única." }
+  ],
+  "builds": [
+    {
+      "name": "Cataphract Castle Rush",
+      "difficulty": "Intermediário",
+      "steps": "Eco eficiente no Feudal · Fast Castle · Cataphractos em produção imediata · Upgrades de armadura prioritários · Push com Cataphractos — absorvem dano enquanto avançam · Fogo Grego para siege",
+      "goal": "Cataphractos no Castle Age são praticamente invencíveis sem counters específicos"
+    },
+    {
+      "name": "Defesa + Fogo Grego Counter",
+      "difficulty": "Iniciante",
+      "steps": "Defesa total no Feudal · Towers com Fogo Grego nas entradas · Cataphractos para patrulha · Contra-atacar quando o inimigo se expor · Fogo Grego na retaliação para maximizar dano",
+      "goal": "Deixar o inimigo atacar sua defesa de Fogo Grego e contra-atacar quando ele estiver enfraquecido"
+    },
+    {
+      "name": "Tagmata Flexible Mid Game",
+      "difficulty": "Avançado",
+      "steps": "Avaliar exército inimigo · Contratar Tagmata específica para counter · Mix de Cataphractos + Tagmata especializada · Adaptar composição conforme a partida evolui · Pressão calculada com exército otimizado",
+      "goal": "Usar mercenários para criar counter perfeito contra qualquer composição inimiga"
+    }
+  ],
+  "strategies": [
+    { "name": "Fogo Grego como dissuasor", "description": "Posicione unidades com Fogo Grego nas entradas da base. O dano em área desencoraja ataques frontais e força o inimigo a buscar ângulos específicos que você pode preparar." },
+    { "name": "Cataphractos absorvem dano no front", "description": "Com a enorme armadura, Cataphractos servem como tanques. Coloque-os na frente com infantaria mais frágil atrás — eles absorvem flechas e spearmen enquanto a infantaria causa dano." },
+    { "name": "Contratar Tagmata certa para o matchup", "description": "Avalie o que o oponente está fazendo antes de contratar Tagmata. Spearmen Tagmata contra cavalaria, Archers Tagmata contra infantaria pesada — a contratação certa faz toda a diferença." }
+  ],
+  "terrain": {
+    "favorable": [
+      { "icon": "🌊", "name": "Mapas com água (naval)", "description": "Fogo Grego em navios cria uma marinha devastadora. Controle naval com Fogo Grego é basicamente imbatível na maioria dos matchups." },
+      { "icon": "🏙", "name": "Mapas densamente construídos", "description": "Mais estruturas = mais pontos para defenders com Fogo Grego. A defesa em profundidade dos Bizantinos brilha em bases densas." }
+    ],
+    "unfavorable": [
+      { "icon": "🌾", "name": "Planícies abertas sem estruturas", "description": "Sem defesas para apoiar o Fogo Grego, a vantagem defensiva dos Bizantinos é reduzida em campo aberto." },
+      { "icon": "🏹", "name": "Contra rush muito precoce", "description": "Antes de ter Cataphractos, os Bizantinos são apenas mediocres. Rush agressivo antes do Castle pressiona a estratégia." }
+    ]
+  }
+}

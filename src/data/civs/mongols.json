@@ -1,0 +1,53 @@
+{
+  "id": "mongols",
+  "name": "Mongóis",
+  "icon": "🏹",
+  "region": "Asia Central",
+  "era": "Séc. XIII",
+  "tier": "S",
+  "type": "Base",
+  "playstyle": ["Rush", "Cavalaria", "Mobilidade"],
+  "stats": { "attack": 98, "eco": 71, "defense": 58 },
+  "history": "O Império Mongol, fundado por Gengis Khan no início do século XIII, tornou-se o maior império contíguo da história humana. Os mongóis eram mestres da guerra de movimento, combinando velocidade devastadora com arqueiros a cavalo altamente treinados. Sua capacidade de desmontar e reposicionar acampamentos inteiros permitia mobilidade sem precedentes. Em AoE4, essa herança se reflete em edifícios móveis, caça duplicada e cavalaria naturalmente mais rápida, tornando os Mongóis a civ de rush por excelência.",
+  "advantages": [
+    { "icon": "🏇", "title": "Cavalaria mais rápida do jogo", "description": "Lanceiros e Arqueiros a Cavalo com +15% de velocidade base. Permite cercar, flanquear e escapar com facilidade de qualquer combate." },
+    { "icon": "🏕", "title": "Edifícios completamente móveis", "description": "Praticamente todos os edifícios, incluindo o Town Center (Ger), podem ser desmontados e reposicionados. Adaptação total a qualquer mapa ou situação." },
+    { "icon": "🥩", "title": "Caça duplicada", "description": "Hunters coletam carne de animais 2x mais rápido que outras civs, abrindo uma economia agressiva no Feudal com menos aldeões necessários." }
+  ],
+  "builds": [
+    {
+      "name": "Scouts Rush (Feudal Agressivo)",
+      "difficulty": "Iniciante",
+      "steps": "6 aldeões → caça · 3 aldeões → madeira · Avançar Feudal com 16 pop · Stall no Ger para garantir comida · Produzir Scouts em loop imediato ao chegar no Feudal · Harass constante nos aldeões inimigos",
+      "goal": "Pressão imediata no Feudal Age, impedir expansão econômica do adversário"
+    },
+    {
+      "name": "Fast Castle + Mangudai",
+      "difficulty": "Intermediário",
+      "steps": "Caça máxima até 22 pop · Avançar Feudal sem construir militar · Skip total do Feudal militar · Castle direto com comida e ouro · Mangudai em massa logo ao chegar no Castle · Upgrades de cavalaria prioritários",
+      "goal": "Domínio total no Castle Age com a unidade mais poderosa dos Mongóis — o Mangudai"
+    },
+    {
+      "name": "Ovoo Double Production",
+      "difficulty": "Avançado",
+      "steps": "Colocar Ger sobre pedra (Ovoo ativado) · Dupla produção de unidades militares via Ovoo gastando pedra · Eco balanceada: ouro + pedra prioritários · Timing attack com flood de unidades no Castle/Imperial · Manter pressão contínua para não dar tempo de eco ao oponente",
+      "goal": "Flooding de unidades via mecânica exclusiva do Ovoo para sobrepor o adversário com quantidade"
+    }
+  ],
+  "strategies": [
+    { "name": "Harass e Kite constante", "description": "Com a velocidade superior, mantenha pressão constante nos trabalhadores inimigos no Feudal. Nunca fique parado — ataque, recue ao ser engajado, e volte. O objetivo é desacelerar a eco adversária sem perder unidades." },
+    { "name": "Reposicionamento de Ger", "description": "Mova o Town Center para posições de recursos ricos (próximo a caça abundante ou pedra) conforme a partida avança. Isso reduz o tempo de caminhada dos aldeões e aumenta a eficiência econômica dramaticamente." },
+    { "name": "Split attack em dois flancos", "description": "Com Mangudais no Castle Age, ataque simultâneo em dois flancos. O inimigo raramente tem exército suficiente para cobrir ambos os pontos, forçando decisões difíceis e perdas de aldeões." }
+  ],
+  "terrain": {
+    "favorable": [
+      { "icon": "🌾", "name": "Planícies abertas", "description": "Máximo aproveitamento da velocidade de cavalaria. Sem obstáculos para flanquear e perseguir unidades inimigas." },
+      { "icon": "🏜", "name": "Mapas áridos com caça", "description": "Alta densidade de recursos de caça potencializa a economia de aldeões por caça duplicada dos Mongóis." },
+      { "icon": "🗺", "name": "Mapas grandes", "description": "Espaço para manobras extensas favorece a mobilidade extrema. Dificulta o adversário de criar linhas defensivas eficazes." }
+    ],
+    "unfavorable": [
+      { "icon": "🌲", "name": "Floresta densa", "description": "Restringe severamente a mobilidade da cavalaria, neutralizando o principal diferencial estratégico dos Mongóis." },
+      { "icon": "🏔", "name": "Mapas com choke points", "description": "Passagens estreitas anulam flanqueamento. O inimigo pode defender com poucos soldados contra sua cavalaria." }
+    ]
+  }
+}

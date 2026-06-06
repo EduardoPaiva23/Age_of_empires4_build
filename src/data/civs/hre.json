@@ -1,0 +1,52 @@
+{
+  "id": "hre",
+  "name": "Sacro Império Romano",
+  "icon": "🦅",
+  "region": "Europa Central",
+  "era": "Séc. X–XV",
+  "tier": "B",
+  "type": "Base",
+  "playstyle": ["Defesa", "Relíquias", "Man-at-Arms"],
+  "stats": { "attack": 75, "eco": 82, "defense": 95 },
+  "history": "O Sacro Império Romano Germânico foi uma das entidades políticas mais complexas da Idade Média, unindo centenas de principados sob um único imperador. Sua força estava na rede de cidades livres, na Igreja e na infantaria pesada bem treinada. Em AoE4, o Sacro Império é a civ mais defensiva do jogo, com prelados que abençoam aldeões e edifícios, Man-at-Arms com armadura superior, e a capacidade de acumular ouro passivo coletando Relíquias sagradas.",
+  "advantages": [
+    { "icon": "✝", "title": "Prelados e bênçãos", "description": "Prelados podem abençoar aldeões (coletam mais rápido) ou edifícios militares (produzem mais rápido). Versatilidade econômica e militar única." },
+    { "icon": "📿", "title": "Relíquias geram ouro passivo", "description": "Relíquias colocadas em Igrejas geram ouro continuamente. Controlar relíquias é uma vitória econômica silenciosa que se acumula ao longo da partida." },
+    { "icon": "🛡", "title": "Man-at-Arms com armadura superior", "description": "Man-at-Arms do SIR têm mais armadura e saúde que outras civs. Tankam muito mais dano, tornando confrontos diretos favoráveis." }
+  ],
+  "builds": [
+    {
+      "name": "Man-at-Arms Rush Feudal",
+      "difficulty": "Iniciante",
+      "steps": "10 aldeões → comida · 3 aldeões → ouro · Prelado imediato bênção de aldeões · Avançar Feudal com 18–20 pop · Man-at-Arms em produção contínua · Pressão pesada na base inimiga",
+      "goal": "Usar Man-at-Arms superiores para dominar o combate direto no Feudal Age"
+    },
+    {
+      "name": "Relíquias Fast Castle",
+      "difficulty": "Intermediário",
+      "steps": "Eco no Feudal · Prelado para coletar relíquias do mapa · Fast Castle · Igreja para depositar relíquias · Ouro passivo financiando cavalaria e upgrades · Pressão no Castle com recurso abundante",
+      "goal": "Controlar relíquias para vantagem econômica passiva, financiando exército superior no Castle"
+    },
+    {
+      "name": "Landmark Rush Meinwerk",
+      "difficulty": "Avançado",
+      "steps": "Meinwerk Palace como Landmark de Feudal · Upgrades de Blacksmith com 50% de desconto · Eco e militar paralelos · Man-at-Arms fully-upgraded no Feudal/Castle · Pressão com infantaria tech-up superior",
+      "goal": "Conseguir Man-at-Arms com upgrades completos antes do oponente, criando infantaria dominante"
+    }
+  ],
+  "strategies": [
+    { "name": "Controle de Relíquias agressivo", "description": "Envie Prelados para coletar relíquias do mapa logo no Feudal. Cada relíquia vale ouro constante — 3 relíquias são equivalente a vários aldeões minerando ouro." },
+    { "name": "Defesa ativa com bênçãos", "description": "Prelados nas estruturas militares produzem unidades mais rápido durante ataques. Transforme sua base em uma fábrica de defesa ativa, não apenas passiva." },
+    { "name": "Pressão de infantaria pesada", "description": "Man-at-Arms do SIR vencem quase todos os duelos de infantaria. Avance no mapa com formações densas, protegendo flancos com spearmen e siege atrás." }
+  ],
+  "terrain": {
+    "favorable": [
+      { "icon": "⛪", "name": "Mapas com muitas relíquias", "description": "Mais relíquias para coletar = mais ouro passivo. O SIR se beneficia desproporcionalmente de mapas com muitos pontos de relíquia." },
+      { "icon": "🏰", "name": "Mapas com chokes e posições defensivas", "description": "Infantaria pesada defende chokes extremamente bem. Inimigos têm dificuldade de avançar contra Man-at-Arms em posição." }
+    ],
+    "unfavorable": [
+      { "icon": "🌾", "name": "Planícies abertas sem relíquias", "description": "Sem relíquias e sem defesas naturais, o SIR perde seu diferencial. Civs de cavalaria rápida contornam a infantaria pesada facilmente." },
+      { "icon": "🏹", "name": "Contra civs de arqueiros em massa", "description": "Man-at-Arms sem cobertura de archers são vulneráveis a chuvas de flechas em campo aberto." }
+    ]
+  }
+}

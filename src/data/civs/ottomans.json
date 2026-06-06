@@ -1,0 +1,52 @@
+{
+  "id": "ottomans",
+  "name": "Otomanos",
+  "icon": "☽",
+  "region": "Oriente Médio / Europa",
+  "era": "Séc. XIV–XX",
+  "tier": "S",
+  "type": "DLC",
+  "playstyle": ["Janissários", "Artilharia", "Produção automática"],
+  "stats": { "attack": 92, "eco": 80, "defense": 87 },
+  "history": "O Império Otomano foi um dos mais duradouros da história, dominando por mais de 600 anos o cruzamento entre Europa, Ásia e África. Sua força militar estava nos temidos Janissários — infantaria de elite criada por um sistema único de recrutamento — e na artilharia avançada que quebrou muralhas consideradas inexpugnáveis, como as de Constantinopla em 1453. Em AoE4, os Otomanos possuem produção automática de aldeões (sem clicar) e Janissários de alto dano, tornando-os extremamente forte no início e mid game.",
+  "advantages": [
+    { "icon": "🏭", "title": "Produção automática de aldeões", "description": "Town Centers produzem aldeões automaticamente sem intervenção. Permite focar 100% no exército sem se preocupar com eco, eliminando o erro mais comum de iniciantes." },
+    { "icon": "🪖", "title": "Janissários de alta defesa", "description": "Janissários têm mais armadura que infantaria padrão e bônus de dano. São extremamente eficientes no custo-benefício de combate." },
+    { "icon": "💣", "title": "Grande Bombarda exclusiva", "description": "A Grande Bombarda Otomana é o siege mais poderoso do Castle Age. Destrói construções e formações inimigas com dano absurdo." }
+  ],
+  "builds": [
+    {
+      "name": "Janissary Forward Rush",
+      "difficulty": "Iniciante",
+      "steps": "Aldeões automáticos → foco total em militar · Janissários em produção imediata · Forward militar para pressão precoce · Janissários + arqueiros para cobertura · Pressão constante sem parar",
+      "goal": "Usar Janissários superiores para dominar o Feudal/Castle com menos micro de eco"
+    },
+    {
+      "name": "Mehmed Imperial March",
+      "difficulty": "Intermediário",
+      "steps": "Janissários no Feudal para pressão · Fast Castle com eco automática · Grande Bombarda no Castle · Push com Bombarda + Janissários protegendo · Demolir a base do adversário sistematicamente",
+      "goal": "Combinar o siege devastador da Grande Bombarda com Janissários como proteção"
+    },
+    {
+      "name": "Sipahi Cavalry Support",
+      "difficulty": "Avançado",
+      "steps": "Eco automática liberando foco para militar · Mistura de Janissários + Sipahi (cavalaria otomana) · Janissários no corpo-a-corpo · Sipahi flanqueando e perseguindo unidades que fogem · Controle completo do mapa",
+      "goal": "Força combinada de infantaria + cavalaria que cobre todas as fraquezas individualmente"
+    }
+  ],
+  "strategies": [
+    { "name": "Aproveitar a eco automática para focar no militar", "description": "A maior vantagem dos Otomanos é não precisar gerenciar aldeões. Use esse tempo mental integralmente para micro de exército — isso é uma vantagem de habilidade enorme." },
+    { "name": "Grande Bombarda como win condition", "description": "Uma vez com Grande Bombarda em campo, avance diretamente para a base inimiga. Nenhum edifício aguenta muito tempo. Proteja a Bombarda com Janissários e ela destrói tudo." },
+    { "name": "Pressão antes do Castle", "description": "Janissários no Feudal contra a maioria das civs é vantagem direta. Não espere o Castle — pressione desde o Feudal com infantaria superior." }
+  ],
+  "terrain": {
+    "favorable": [
+      { "icon": "🏙", "name": "Qualquer terreno (alta versatilidade)", "description": "Com produção automática e unidades fortes, os Otomanos são viáveis em quase qualquer configuração de mapa." },
+      { "icon": "🏰", "name": "Mapas com muitas construções para bombardear", "description": "A Grande Bombarda brilha contra bases densamente construídas — bases com muitas estruturas são alvos ideais." }
+    ],
+    "unfavorable": [
+      { "icon": "🌾", "name": "Partidas muito longas em eco defensiva", "description": "A produção automática é boa mas não é a mais eficiente. Em partidas que chegam ao Imperial com eco máxima, outras civs de eco pura podem superar os Otomanos." },
+      { "icon": "🐘", "name": "Contra Elefantes e siege pesado", "description": "Janissários não têm bônus específico contra elefantes. Requer Grande Bombarda ou Sipahi para lidar com essas ameaças." }
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "abbasid",
+  "name": "Dinastia Abassida",
+  "icon": "🌙",
+  "region": "Oriente Médio",
+  "era": "Séc. VIII–XIII",
+  "tier": "B",
+  "type": "Base",
+  "playstyle": ["Cameleiros", "Wing upgrades", "Eco adaptável"],
+  "stats": { "attack": 76, "eco": 90, "defense": 76 },
+  "history": "O Califado Abássida, com capital em Bagdá, foi o centro intelectual do mundo islâmico durante a Idade de Ouro do Islã (séc. VIII–XIII). Bagdá era a maior cidade do mundo, lar de matemáticos, astrônomos e filósofos. Em AoE4, os Abassidas são a civ mais adaptável: o Casa da Sabedoria (House of Wisdom) cresce com Wings (alas) que escolhemos, cada uma dando bônus econômico, militar, comercial ou científico. Seus Cameleiros são devastadores contra cavalaria inimiga.",
+  "advantages": [
+    { "icon": "🏛", "title": "House of Wisdom com Wings", "description": "Escolha as Wings que potencializam sua estratégia: Military, Economic, Trade ou Technology. Cada Wing dá bônus únicos que moldam completamente o estilo de jogo." },
+    { "icon": "🐪", "title": "Cameleiros anti-cavalaria", "description": "Camel Rider inflige bônus de dano contra qualquer cavalaria. Uma força de Cameleiros desmonta literalmente qualquer exército de cavalos." },
+    { "icon": "🔬", "title": "Abubakar avançado único", "description": "Tecnologias exclusivas na House of Wisdom criam upgrades únicos não disponíveis para outras civs, como madeira mais rápida e produção acelerada." }
+  ],
+  "builds": [
+    {
+      "name": "Military Wing Rush",
+      "difficulty": "Iniciante",
+      "steps": "House of Wisdom imediata · Military Wing primeiro · Cameleiros em produção · Rush nos aldeões de cavalaria adversária · Harass constante com Cameleiros no Feudal",
+      "goal": "Pressão com Cameleiros que counter qualquer cavalaria do oponente"
+    },
+    {
+      "name": "Economic Wing Boom",
+      "difficulty": "Intermediário",
+      "steps": "Economic Wing imediata · Bônus de fazenda e coleta · Máximo de aldeões · Fast Castle · Múltiplas Wings ativas no Castle · Exército diversificado com ouro abundante",
+      "goal": "Boom econômico com Economic Wing para dominar o mid/late game com recursos superiores"
+    },
+    {
+      "name": "Adaptativo com múltiplas Wings",
+      "difficulty": "Avançado",
+      "steps": "Avaliar o adversário nos primeiros minutos · Escolher Wing conforme o matchup · Trocar estratégia conforme necessário · Military vs cavalaria · Trade para longas partidas · Technology para upgrades únicos",
+      "goal": "Vencer pela adaptabilidade — usar a Wing certa contra o estilo de jogo do oponente"
+    }
+  ],
+  "strategies": [
+    { "name": "Ler o oponente antes de escolher Wing", "description": "Os Abassidas são poderosos justamente porque se adaptam. Observe o que o inimigo está fazendo nos primeiros minutos e escolha a Wing que melhor counter a estratégia dele." },
+    { "name": "Cameleiros como resposta à cavalaria", "description": "Se o oponente está apostando em cavalaria, produza Cameleiros imediatamente. São o melhor counter específico de cavalaria no jogo." },
+    { "name": "House of Wisdom como hub de pesquisa", "description": "As tecnologias exclusivas da House of Wisdom são frequentemente ignoradas por oponentes. Pesquise-as cedo para surpresas táticas que o adversário não está preparado para counter." }
+  ],
+  "terrain": {
+    "favorable": [
+      { "icon": "🏜", "name": "Mapas áridos e abertos", "description": "Cameleiros brilham em espaço aberto onde podem perseguir cavalaria inimiga sem obstáculos." },
+      { "icon": "🛤", "name": "Mapas com rotas de comércio", "description": "Trade Wing + comércio eficiente gera recursos que financiam a adaptabilidade estratégica dos Abassidas." }
+    ],
+    "unfavorable": [
+      { "icon": "🌲", "name": "Floresta densa", "description": "Cameleiros perdem parte da mobilidade em terreno fechado. Oponentes com infantaria pesada têm vantagem em chokes." },
+      { "icon": "⚡", "name": "Partidas muito rápidas", "description": "A força dos Abassidas cresce com as Wings. Partidas que terminam antes de ativar 2+ Wings não aproveitam o potencial adaptativo da civ." }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "order-of-the-dragon",
+  "name": "Ordem do Dragão",
+  "icon": "🐲",
+  "region": "Europa Central",
+  "era": "Séc. XV",
+  "tier": "B",
+  "type": "Variante",
+  "variantOf": "hre",
+  "playstyle": ["Dragão Sagrado", "Relíquias", "Infantaria de elite"],
+  "stats": { "attack": 82, "eco": 78, "defense": 90 },
+  "history": "A Ordem do Dragão foi uma ordem de cavalaria real fundada em 1408 pelo Rei Sigismundo da Hungria, com o objetivo de proteger a Cristandade contra os Otomanos. Seus membros incluíam o famoso Vlad II, pai de Vlad Empalador. Em AoE4, é uma civilização variante do Sacro Império Romano com foco em bênçãos dracônicas — unidades abençoadas pelo Dragão Sagrado ganham buffs únicos de dano e resistência, criando um estilo de jogo que mistura religião e combate de elite.",
+  "advantages": [
+    { "icon": "🐲", "title": "Bênção do Dragão nas unidades", "description": "Unidades abençoadas pelo Dragão Sagrado ganham buffs temporários de dano e resistência. Timing de bênção no momento certo vira batalhas." },
+    { "icon": "✝", "title": "Prelados com bênçãos aprimoradas", "description": "Prelados da Ordem têm raio e potência de bênção superiores ao SIR base. Buffs mais rápidos e mais impactantes no campo." },
+    { "icon": "⚔", "title": "Man-at-Arms de elite (Dragon Guard)", "description": "Dragon Guards são Man-at-Arms com atributos superiores e resistência extra graças às bênçãos dracônicas." }
+  ],
+  "builds": [
+    {
+      "name": "Dragon Guard Rush",
+      "difficulty": "Intermediário",
+      "steps": "Prelado abençoando Dragon Guards imediatamente · Dragon Guards em produção · Bênção ativa antes de engajar · Pressão com infantaria abençoada · Relíquias para ouro passivo enquanto pressiona",
+      "goal": "Dragon Guards abençoados vencem virtualmente qualquer confronto de infantaria no Feudal/Castle"
+    },
+    {
+      "name": "Blessing Timing Attack",
+      "difficulty": "Avançado",
+      "steps": "Acumular exército · Prelado com bênção carregada · Ativar bênção do Dragão imediatamente antes de atacar · Timing attack com buffs ativos · Maximizar dano na janela de bênção",
+      "goal": "Devastar o inimigo no exato momento em que o buff do Dragão está ativo — burst de poder insano"
+    },
+    {
+      "name": "Relíquias + Dragon Economy",
+      "difficulty": "Intermediário",
+      "steps": "Coletar relíquias com Prelados · Igreja para renda passiva · Dragon Guards como defesa · Castle com exército abençoado · Push quando ouro de relíquias cobrir a produção constante",
+      "goal": "Combinar a renda de relíquias do SIR com o poder de combate das bênçãos dracônicas"
+    }
+  ],
+  "strategies": [
+    { "name": "Bênção = janela de poder", "description": "A bênção do Dragão é um burst de poder temporário. Planeje ataques para que o inimigo seja engajado exatamente quando a bênção está ativa — o timing é tudo." },
+    { "name": "Prelados no front", "description": "Diferente do SIR base onde Prelados ficam atrás bençoando eco, na Ordem os Prelados devem acompanhar o exército para aplicar bênçãos em campo." },
+    { "name": "Dragon Guard como linha de frente", "description": "Dragon Guards não são apenas Man-at-Arms melhores — são a espinha dorsal do exército. Proteja-os com outros tipos de unidades nas flanças e deixe-os no centro do combate." }
+  ],
+  "terrain": {
+    "favorable": [
+      { "icon": "⛪", "name": "Mapas com Relíquias", "description": "Como herda da SIR, Relíquias são renda passiva importante. Mapas com múltiplas relíquias potencializam a economia da Ordem." },
+      { "icon": "🏰", "name": "Terreno defensivo", "description": "Dragon Guards em posições defensivas com Prelado bençoando são praticamente impenetráveis. Chokes estreitos maximizam o poder da infantaria de elite." }
+    ],
+    "unfavorable": [
+      { "icon": "🌾", "name": "Contra cavalaria rápida em campo aberto", "description": "Cavalaria rápida pode evitar o engajamento da infantaria abençoada. Bênçãos expiram antes de alcançar unidades que ficam recuando." },
+      { "icon": "⚡", "name": "Partidas sem tempo para coleta de Relíquias", "description": "Se for muito pressionado no início, não consegue coletar relíquias para a renda passiva." }
+    ]
+  }
+}

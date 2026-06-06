@@ -1,0 +1,240 @@
+<style>
+  :root {
+    --bg: #0f172a; --surface: #1e293b; --surface2: #263447; --border: #334155;
+    --accent: #3b82f6; --accent2: #60a5fa; --gold: #f59e0b; --green: #10b981;
+    --red: #ef4444; --purple: #8b5cf6; --text: #e2e8f0; --sub: #94a3b8;
+  }
+  body { background: var(--bg); color: var(--text); font-family: 'Segoe UI', sans-serif; }
+  h2 { color: var(--text); font-size: 1.05rem; margin-bottom: 4px; }
+  .subtitle { color: var(--sub); font-size: 0.82rem; margin-bottom: 18px; }
+
+  .cards { display: flex; flex-direction: column; gap: 16px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; cursor: pointer; transition: border-color 0.2s; }
+  .card:hover { border-color: var(--accent); }
+  .card.selected { border-color: var(--accent); box-shadow: 0 0 0 2px rgba(59,130,246,0.3); }
+  .card-header { background: var(--surface2); padding: 10px 16px; display: flex; align-items: center; gap: 12px; border-bottom: 1px solid var(--border); }
+  .card-label { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.1em; color: var(--accent); text-transform: uppercase; background: rgba(59,130,246,0.15); padding: 3px 10px; border-radius: 20px; }
+  .card-body { padding: 12px 14px; }
+
+  /* Shared build skeleton */
+  .build-mock { background: var(--surface2); border-radius: 10px; border: 1px solid var(--border); overflow: hidden; }
+  .build-head { display: flex; align-items: center; gap: 10px; padding: 9px 12px; border-bottom: 1px solid var(--border); }
+  .bnum { width: 24px; height: 24px; background: var(--accent); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 0.75rem; flex-shrink: 0; }
+  .bname { font-weight: 700; font-size: 0.85rem; flex: 1; }
+  .dbadge { font-size: 0.62rem; font-weight: 700; padding: 2px 7px; border-radius: 20px; text-transform: uppercase; }
+  .d-ini { background: #065f46; color: #6ee7b7; }
+  .d-int { background: #1d4ed8; color: #93c5fd; }
+  .d-avd { background: #7c3aed; color: #c4b5fd; }
+  .build-content { padding: 10px 12px; }
+
+  /* Layout helpers */
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 8px; }
+  .grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px; margin-bottom: 8px; }
+  .block { background: var(--bg); border-radius: 8px; padding: 8px 10px; }
+  .blabel { font-size: 0.6rem; color: var(--sub); text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 5px; font-weight: 700; }
+  .btext { font-size: 0.7rem; color: var(--text); line-height: 1.35; }
+  .goal-bar { background: rgba(59,130,246,0.1); border: 1px solid rgba(59,130,246,0.25); border-radius: 6px; padding: 6px 10px; font-size: 0.7rem; color: var(--accent2); }
+
+  /* Chips */
+  .chips { display: flex; gap: 4px; flex-wrap: wrap; margin-top: 4px; }
+  .chip { font-size: 0.62rem; padding: 2px 7px; border-radius: 20px; font-weight: 600; }
+  .c-food { background: rgba(16,185,129,0.15); color: #6ee7b7; border: 1px solid rgba(16,185,129,0.3); }
+  .c-wood { background: rgba(245,158,11,0.15); color: #fde68a; border: 1px solid rgba(245,158,11,0.3); }
+  .c-gold { background: rgba(251,191,36,0.15); color: #fcd34d; border: 1px solid rgba(251,191,36,0.3); }
+  .c-beats { background: rgba(16,185,129,0.12); color: #6ee7b7; border: 1px solid rgba(16,185,129,0.25); }
+  .c-weak { background: rgba(239,68,68,0.12); color: #fca5a5; border: 1px solid rgba(239,68,68,0.25); }
+  .c-when { background: rgba(139,92,246,0.12); color: #c4b5fd; border: 1px solid rgba(139,92,246,0.25); }
+  .c-map { background: rgba(148,163,184,0.12); color: #cbd5e1; border: 1px solid rgba(148,163,184,0.3); }
+  .c-unit { background: rgba(59,130,246,0.12); color: #93c5fd; border: 1px solid rgba(59,130,246,0.25); }
+
+  /* Step list */
+  .steps { margin: 0; padding: 0; list-style: none; }
+  .step { display: flex; gap: 8px; padding: 4px 0; border-bottom: 1px solid var(--border); font-size: 0.68rem; }
+  .step:last-child { border-bottom: none; }
+  .step-t { color: var(--gold); font-family: monospace; width: 36px; flex-shrink: 0; font-weight: 700; }
+  .step-d { color: var(--text); line-height: 1.3; }
+
+  /* Age timeline */
+  .tl { display: flex; gap: 3px; }
+  .age { flex: 1; text-align: center; font-size: 0.58rem; font-weight: 700; padding: 5px 2px; border-radius: 5px; }
+  .age-d { background: #374151; color: #9ca3af; }
+  .age-f { background: #78350f; color: #fde68a; outline: 2px solid var(--gold); }
+  .age-c { background: #1e3a5f; color: #93c5fd; opacity: 0.5; }
+  .age-i { background: #3b1a6b; color: #c4b5fd; opacity: 0.35; }
+
+  /* Power curve */
+  .power-row { display: flex; align-items: center; gap: 8px; margin-top: 4px; }
+  .power-label { font-size: 0.6rem; color: var(--sub); width: 50px; }
+  .power-bar { flex: 1; height: 5px; background: var(--border); border-radius: 3px; overflow: hidden; }
+  .power-fill { height: 100%; border-radius: 3px; }
+  .pf-high { background: linear-gradient(90deg, var(--green), #6ee7b7); }
+  .pf-mid { background: linear-gradient(90deg, var(--accent), var(--purple)); }
+  .pf-low { background: linear-gradient(90deg, var(--red), #f87171); }
+
+  /* Pro tip */
+  .pro-tip { background: rgba(245,158,11,0.08); border-left: 3px solid var(--gold); border-radius: 0 6px 6px 0; padding: 7px 10px; font-size: 0.68rem; color: #fde68a; margin-top: 8px; font-style: italic; }
+
+  /* Phases */
+  .phases { display: flex; gap: 0; border-radius: 8px; overflow: hidden; margin-bottom: 8px; }
+  .phase { flex: 1; padding: 8px 6px; text-align: center; }
+  .phase-dark { background: #1f2937; border-right: 1px solid var(--border); }
+  .phase-feudal { background: #2d1b00; border-right: 1px solid var(--border); }
+  .phase-castle { background: #0c1f3f; }
+  .phase-name { font-size: 0.58rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 4px; }
+  .pn-dark { color: #9ca3af; }
+  .pn-feudal { color: #fde68a; }
+  .pn-castle { color: #93c5fd; }
+  .phase-text { font-size: 0.62rem; color: var(--sub); line-height: 1.3; }
+
+  .section-tag { display: inline-block; font-size: 0.6rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent); border: 1px solid rgba(59,130,246,0.3); padding: 2px 7px; border-radius: 20px; margin-bottom: 10px; }
+</style>
+
+<h2>O que deve aparecer dentro de cada Build Card?</h2>
+<p class="subtitle">Escolha o conjunto de informações estratégicas para cada build.</p>
+
+<div class="cards">
+
+  <!-- OPÇÃO A: Recursos + Steps + Counters -->
+  <div class="card" data-choice="a" onclick="toggleSelect(this)">
+    <div class="card-header">
+      <div class="letter">A</div>
+      <div class="card-label">Recursos · Passos · Counters</div>
+    </div>
+    <div class="card-body">
+      <div class="section-tag">Foco: Execução e matchup</div>
+      <div class="build-mock">
+        <div class="build-head">
+          <div class="bnum">1</div>
+          <div class="bname">Mangudai Rush Feudal</div>
+          <span class="dbadge d-int">Intermediário</span>
+        </div>
+        <div class="build-content">
+          <div class="grid-2">
+            <div class="block">
+              <div class="blabel">🏗️ Recursos iniciais</div>
+              <div class="chips"><span class="chip c-food">🌾 Comida</span><span class="chip c-gold">💰 Ouro</span></div>
+              <div class="btext" style="margin-top:5px">Pop 22 → Feudal ~4:30</div>
+            </div>
+            <div class="block">
+              <div class="blabel">📋 Passos-chave</div>
+              <ul class="steps">
+                <li class="step"><span class="step-t">0:00</span><span class="step-d">6 aldeões → comida</span></li>
+                <li class="step"><span class="step-t">2:00</span><span class="step-d">4 → madeira, Kurultai</span></li>
+                <li class="step"><span class="step-t">4:30</span><span class="step-d">⚡ Avançar Feudal</span></li>
+              </ul>
+            </div>
+          </div>
+          <div class="block" style="margin-bottom:8px">
+            <div class="blabel">⚔️ Counters</div>
+            <div class="chips">
+              <span class="chip c-beats">✓ Eco passiva</span>
+              <span class="chip c-beats">✓ Sem muralhas</span>
+              <span class="chip c-weak">✗ Spear + Muralhas</span>
+              <span class="chip c-weak">✗ Longbow mass</span>
+            </div>
+          </div>
+          <div class="goal-bar">🎯 Destruir a economia inimiga antes do Castle Age</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- OPÇÃO B: Timeline + Composição + Quando usar + Pro tip -->
+  <div class="card" data-choice="b" onclick="toggleSelect(this)">
+    <div class="card-header">
+      <div class="letter">B</div>
+      <div class="card-label">Idades · Composição · Quando usar · Dica pro</div>
+    </div>
+    <div class="card-body">
+      <div class="section-tag">Foco: Estratégia e contexto</div>
+      <div class="build-mock">
+        <div class="build-head">
+          <div class="bnum">1</div>
+          <div class="bname">Fast Castle + Mangudai</div>
+          <span class="dbadge d-avd">Avançado</span>
+        </div>
+        <div class="build-content">
+          <div class="block" style="margin-bottom:8px">
+            <div class="blabel">📅 Progressão de idades</div>
+            <div class="tl" style="margin-top:5px">
+              <div class="age age-d">Dark<br>Eco</div>
+              <div class="age age-f">Feudal<br>⚡ Rush</div>
+              <div class="age age-c">Castle<br>Boom</div>
+              <div class="age age-i">Imperial<br>Lategame</div>
+            </div>
+          </div>
+          <div class="grid-2">
+            <div class="block">
+              <div class="blabel">🐴 Composição</div>
+              <div class="chips"><span class="chip c-unit">Mangudai</span><span class="chip c-unit">Spear</span></div>
+              <div class="btext" style="margin-top:4px">Swap para Siege no Castle</div>
+            </div>
+            <div class="block">
+              <div class="blabel">🕐 Quando usar</div>
+              <div class="chips">
+                <span class="chip c-when">Mapa aberto</span>
+                <span class="chip c-when">vs turtle</span>
+                <span class="chip c-map">Planície</span>
+              </div>
+            </div>
+          </div>
+          <div class="pro-tip">💡 Pro: Use Kurultai para ativar o bônus de dano no momento exato do push</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- OPÇÃO C: Fases do jogo + Curva de poder + Todos os blocos -->
+  <div class="card" data-choice="c" onclick="toggleSelect(this)">
+    <div class="card-header">
+      <div class="letter">C</div>
+      <div class="card-label">Fases · Poder · Tudo integrado</div>
+    </div>
+    <div class="card-body">
+      <div class="section-tag">Foco: Visão completa da estratégia</div>
+      <div class="build-mock">
+        <div class="build-head">
+          <div class="bnum">1</div>
+          <div class="bname">Mangudai Rush Feudal</div>
+          <span class="dbadge d-int">Intermediário</span>
+        </div>
+        <div class="build-content">
+          <!-- Phases -->
+          <div class="phases">
+            <div class="phase phase-dark">
+              <div class="phase-name pn-dark">Dark Age</div>
+              <div class="phase-text">22 aldeões, foco comida + ouro</div>
+            </div>
+            <div class="phase phase-feudal">
+              <div class="phase-name pn-feudal">⚡ Feudal</div>
+              <div class="phase-text">Mangudai + Spearknight, pressão constante</div>
+            </div>
+            <div class="phase phase-castle">
+              <div class="phase-name pn-castle">Castle</div>
+              <div class="phase-text">Siege + Eco backup, trocar se necessário</div>
+            </div>
+          </div>
+          <!-- Power curve -->
+          <div class="block" style="margin-bottom:8px">
+            <div class="blabel">📊 Curva de poder</div>
+            <div class="power-row"><div class="power-label">Dark Age</div><div class="power-bar"><div class="power-fill pf-low" style="width:25%"></div></div></div>
+            <div class="power-row"><div class="power-label">Feudal</div><div class="power-bar"><div class="power-fill pf-high" style="width:90%"></div></div></div>
+            <div class="power-row"><div class="power-label">Castle</div><div class="power-bar"><div class="power-fill pf-mid" style="width:55%"></div></div></div>
+          </div>
+          <div class="grid-2">
+            <div class="block">
+              <div class="blabel">✓ Bate</div>
+              <div class="chips"><span class="chip c-beats">Eco passiva</span><span class="chip c-beats">Sem torres</span></div>
+            </div>
+            <div class="block">
+              <div class="blabel">✗ Perde</div>
+              <div class="chips"><span class="chip c-weak">Muralhas</span><span class="chip c-weak">Longbow mass</span></div>
+            </div>
+          </div>
+          <div class="goal-bar" style="margin-top:8px">🎯 Vencer antes do Castle Age ou garantir vantagem de mapa</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>

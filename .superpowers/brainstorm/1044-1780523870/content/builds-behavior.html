@@ -1,0 +1,236 @@
+<style>
+  :root {
+    --bg: #0f172a; --surface: #1e293b; --surface2: #263447; --border: #334155;
+    --accent: #3b82f6; --accent2: #60a5fa; --gold: #f59e0b; --green: #10b981;
+    --red: #ef4444; --purple: #8b5cf6; --text: #e2e8f0; --sub: #94a3b8;
+  }
+  body { background: var(--bg); color: var(--text); font-family: 'Segoe UI', sans-serif; }
+  h2 { color: var(--text); font-size: 1.05rem; margin-bottom: 4px; }
+  .subtitle { color: var(--sub); font-size: 0.82rem; margin-bottom: 18px; }
+
+  .cards { display: flex; flex-direction: column; gap: 16px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; cursor: pointer; transition: border-color 0.2s; }
+  .card:hover { border-color: var(--accent); }
+  .card.selected { border-color: var(--accent); box-shadow: 0 0 0 2px rgba(59,130,246,0.3); }
+  .card-header { background: var(--surface2); padding: 10px 16px; display: flex; align-items: center; gap: 12px; border-bottom: 1px solid var(--border); }
+  .card-body { padding: 14px 16px; }
+
+  /* Build mocks */
+  .b { border: 1px solid var(--border); border-radius: 8px; overflow: hidden; margin-bottom: 6px; }
+  .b-head { display: flex; align-items: center; gap: 8px; padding: 8px 12px; background: var(--surface2); }
+  .bnum { width: 22px; height: 22px; background: var(--accent); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 0.72rem; flex-shrink: 0; }
+  .bname { font-weight: 700; font-size: 0.82rem; flex: 1; }
+  .dbadge { font-size: 0.6rem; font-weight: 700; padding: 2px 6px; border-radius: 20px; text-transform: uppercase; }
+  .d-int { background: #1d4ed8; color: #93c5fd; }
+  .d-ini { background: #065f46; color: #6ee7b7; }
+  .d-avd { background: #7c3aed; color: #c4b5fd; }
+
+  .b-body { padding: 8px 12px; }
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-bottom: 6px; }
+  .block { background: var(--bg); border-radius: 6px; padding: 7px 8px; }
+  .blabel { font-size: 0.58rem; color: var(--sub); text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 4px; font-weight: 700; }
+  .chips { display: flex; gap: 4px; flex-wrap: wrap; }
+  .chip { font-size: 0.6rem; padding: 2px 6px; border-radius: 20px; font-weight: 600; }
+  .c-food { background: rgba(16,185,129,0.15); color: #6ee7b7; border: 1px solid rgba(16,185,129,0.3); }
+  .c-gold { background: rgba(251,191,36,0.15); color: #fcd34d; border: 1px solid rgba(251,191,36,0.3); }
+  .c-beats { background: rgba(16,185,129,0.12); color: #6ee7b7; border: 1px solid rgba(16,185,129,0.25); }
+  .c-weak { background: rgba(239,68,68,0.12); color: #fca5a5; border: 1px solid rgba(239,68,68,0.25); }
+  .btext { font-size: 0.68rem; color: var(--text); line-height: 1.3; margin-top: 4px; }
+  .steps { list-style: none; margin: 0; padding: 0; }
+  .step { display: flex; gap: 6px; padding: 3px 0; border-bottom: 1px solid var(--border); font-size: 0.65rem; }
+  .step:last-child { border-bottom: none; }
+  .step-t { color: var(--gold); font-family: monospace; width: 34px; flex-shrink: 0; font-weight: 700; }
+  .goal { background: rgba(59,130,246,0.1); border: 1px solid rgba(59,130,246,0.2); border-radius: 5px; padding: 5px 8px; font-size: 0.68rem; color: var(--accent2); }
+
+  /* Collapsed state */
+  .b-collapsed { background: var(--bg); }
+  .b-collapsed .b-head { cursor: pointer; }
+  .b-collapsed .b-head:hover { background: rgba(59,130,246,0.08); }
+  .expand-hint { font-size: 0.62rem; color: var(--sub); margin-left: auto; display: flex; align-items: center; gap: 3px; }
+  .expand-arrow { color: var(--accent); }
+  .preview-text { font-size: 0.65rem; color: var(--sub); padding: 5px 12px 8px; border-top: 1px solid var(--border); font-style: italic; }
+
+  .label-badge { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.1em; color: var(--accent); text-transform: uppercase; background: rgba(59,130,246,0.15); padding: 3px 10px; border-radius: 20px; }
+
+  .pros-cons { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-top: 8px; font-size: 0.68rem; }
+  .pro { color: var(--green); } .con { color: var(--red); }
+</style>
+
+<h2>Como os builds devem aparecer na página?</h2>
+<p class="subtitle">Escolha o comportamento padrão ao abrir a página de uma civilização.</p>
+
+<div class="cards">
+
+  <!-- OPÇÃO A: Todos sempre expandidos -->
+  <div class="card" data-choice="a" onclick="toggleSelect(this)">
+    <div class="card-header">
+      <div class="letter">A</div>
+      <div class="label-badge">Todos expandidos</div>
+    </div>
+    <div class="card-body">
+      <p style="font-size:0.7rem; color:var(--sub); margin-bottom:10px">Os 3 builds ficam abertos por padrão — toda a informação visível de uma vez, sem clique.</p>
+
+      <!-- Build 1 expanded -->
+      <div class="b">
+        <div class="b-head">
+          <div class="bnum">1</div>
+          <div class="bname">Mangudai Rush Feudal</div>
+          <span class="dbadge d-int">Intermediário</span>
+        </div>
+        <div class="b-body">
+          <div class="grid-2">
+            <div class="block">
+              <div class="blabel">🏗️ Recursos</div>
+              <div class="chips"><span class="chip c-food">🌾 Comida</span><span class="chip c-gold">💰 Ouro</span></div>
+              <div class="btext">Pop 22 → Feudal ~4:30</div>
+            </div>
+            <div class="block">
+              <div class="blabel">📋 Passos</div>
+              <ul class="steps">
+                <li class="step"><span class="step-t">0:00</span><span>6 aldeões comida</span></li>
+                <li class="step"><span class="step-t">2:00</span><span>4 → madeira</span></li>
+                <li class="step"><span class="step-t">4:30</span><span>⚡ Feudal</span></li>
+              </ul>
+            </div>
+          </div>
+          <div class="block" style="margin-bottom:6px">
+            <div class="blabel">⚔️ Counters</div>
+            <div class="chips">
+              <span class="chip c-beats">✓ Eco passiva</span><span class="chip c-beats">✓ Sem muralhas</span>
+              <span class="chip c-weak">✗ Muralhas</span><span class="chip c-weak">✗ Longbow mass</span>
+            </div>
+          </div>
+          <div class="goal">🎯 Destruir a economia inimiga antes do Castle Age</div>
+        </div>
+      </div>
+      <!-- Build 2 expanded -->
+      <div class="b">
+        <div class="b-head">
+          <div class="bnum">2</div>
+          <div class="bname">Fast Castle + Mangudai</div>
+          <span class="dbadge d-avd">Avançado</span>
+        </div>
+        <div class="b-body">
+          <div class="grid-2">
+            <div class="block"><div class="blabel">🏗️ Recursos</div><div class="chips"><span class="chip c-food">🌾</span><span class="chip" style="background:rgba(245,158,11,0.15);color:#fde68a;border:1px solid rgba(245,158,11,0.3)">🪵 Madeira</span></div><div class="btext">Pop 30 → Castle ~7:30</div></div>
+            <div class="block"><div class="blabel">📋 Passos</div><ul class="steps"><li class="step"><span class="step-t">0:00</span><span>8 aldeões eco</span></li><li class="step"><span class="step-t">4:00</span><span>Feudal rápido</span></li><li class="step"><span class="step-t">7:30</span><span>🏰 Castle</span></li></ul></div>
+          </div>
+          <div class="goal" style="margin-top:6px">🎯 Dominar o lategame com unidades Castle Age</div>
+        </div>
+      </div>
+      <p style="font-size:0.65rem; color:var(--sub); text-align:center; margin-top:4px">+ Build 3 expandida logo abaixo...</p>
+
+      <div class="pros-cons">
+        <div class="pro">✓ Sem fricção — info imediata<br>✓ Fácil de comparar os 3 builds</div>
+        <div class="con">✗ Página longa se rolar<br>✗ Pode parecer densa</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- OPÇÃO B: 1 expandido, outros colapsados -->
+  <div class="card" data-choice="b" onclick="toggleSelect(this)">
+    <div class="card-header">
+      <div class="letter">B</div>
+      <div class="label-badge">1º expandido · outros colapsados</div>
+    </div>
+    <div class="card-body">
+      <p style="font-size:0.7rem; color:var(--sub); margin-bottom:10px">O build principal vem totalmente aberto. Os outros ficam colapsados — clique para ver os detalhes.</p>
+
+      <!-- Build 1 expanded -->
+      <div class="b">
+        <div class="b-head">
+          <div class="bnum">1</div>
+          <div class="bname">Mangudai Rush Feudal</div>
+          <span class="dbadge d-int">Intermediário</span>
+          <span style="margin-left:auto; font-size:0.62rem; color:var(--accent)">▲ Aberto</span>
+        </div>
+        <div class="b-body">
+          <div class="grid-2">
+            <div class="block"><div class="blabel">🏗️ Recursos</div><div class="chips"><span class="chip c-food">🌾 Comida</span><span class="chip c-gold">💰 Ouro</span></div><div class="btext">Pop 22 → Feudal ~4:30</div></div>
+            <div class="block"><div class="blabel">📋 Passos</div><ul class="steps"><li class="step"><span class="step-t">0:00</span><span>6 aldeões comida</span></li><li class="step"><span class="step-t">2:00</span><span>4 → madeira</span></li><li class="step"><span class="step-t">4:30</span><span>⚡ Feudal</span></li></ul></div>
+          </div>
+          <div class="block" style="margin-bottom:6px"><div class="blabel">⚔️ Counters</div><div class="chips"><span class="chip c-beats">✓ Eco passiva</span><span class="chip c-weak">✗ Muralhas</span></div></div>
+          <div class="goal">🎯 Destruir a economia antes do Castle Age</div>
+        </div>
+      </div>
+      <!-- Build 2 collapsed -->
+      <div class="b b-collapsed">
+        <div class="b-head">
+          <div class="bnum" style="background:var(--border); color:var(--sub)">2</div>
+          <div class="bname" style="color:var(--sub)">Fast Castle + Mangudai</div>
+          <span class="dbadge d-avd">Avançado</span>
+          <div class="expand-hint"><span class="expand-arrow">▼</span> Ver build</div>
+        </div>
+        <div class="preview-text">Eco segura → Castle ~7:30 · Clique para ver passos e counters</div>
+      </div>
+      <!-- Build 3 collapsed -->
+      <div class="b b-collapsed">
+        <div class="b-head">
+          <div class="bnum" style="background:var(--border); color:var(--sub)">3</div>
+          <div class="bname" style="color:var(--sub)">Tower Rush Eco</div>
+          <span class="dbadge d-ini">Iniciante</span>
+          <div class="expand-hint"><span class="expand-arrow">▼</span> Ver build</div>
+        </div>
+        <div class="preview-text">Pressão defensiva com torres · Clique para ver passos e counters</div>
+      </div>
+
+      <div class="pros-cons">
+        <div class="pro">✓ Página limpa ao abrir<br>✓ Foco no build principal</div>
+        <div class="con">✗ Requires clique pra ver outros<br>✗ Pode esconder info importante</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- OPÇÃO C: Todos colapsados, accordion -->
+  <div class="card" data-choice="c" onclick="toggleSelect(this)">
+    <div class="card-header">
+      <div class="letter">C</div>
+      <div class="label-badge">Accordion — todos colapsados</div>
+    </div>
+    <div class="card-body">
+      <p style="font-size:0.7rem; color:var(--sub); margin-bottom:10px">Todos os builds começam fechados. O usuário escolhe qual explorar — apenas um fica aberto por vez.</p>
+
+      <!-- All collapsed -->
+      <div class="b b-collapsed">
+        <div class="b-head">
+          <div class="bnum">1</div>
+          <div class="bname">Mangudai Rush Feudal</div>
+          <span class="dbadge d-int">Intermediário</span>
+          <div class="expand-hint"><span style="font-size:0.6rem;color:var(--sub)">⏱4:30 · 🌾💰</span>&nbsp;<span class="expand-arrow">▼</span></div>
+        </div>
+        <div class="preview-text">Rush de cavalaria · Objetivo: destruir eco antes do Castle</div>
+      </div>
+      <!-- One "open" to show how it looks -->
+      <div class="b" style="border-color: var(--accent)">
+        <div class="b-head" style="background: rgba(59,130,246,0.1)">
+          <div class="bnum">2</div>
+          <div class="bname">Fast Castle + Mangudai</div>
+          <span class="dbadge d-avd">Avançado</span>
+          <div class="expand-hint"><span class="expand-arrow" style="color:var(--sub)">▲</span></div>
+        </div>
+        <div class="b-body">
+          <div class="grid-2">
+            <div class="block"><div class="blabel">🏗️ Recursos</div><div class="chips"><span class="chip c-food">🌾</span></div><div class="btext">Pop 30 → Castle ~7:30</div></div>
+            <div class="block"><div class="blabel">📋 Passos</div><ul class="steps"><li class="step"><span class="step-t">4:00</span><span>Feudal rápido</span></li><li class="step"><span class="step-t">7:30</span><span>🏰 Castle</span></li></ul></div>
+          </div>
+          <div class="goal" style="margin-top:6px">🎯 Dominar o lategame</div>
+        </div>
+      </div>
+      <div class="b b-collapsed">
+        <div class="b-head">
+          <div class="bnum">3</div>
+          <div class="bname">Tower Rush Eco</div>
+          <span class="dbadge d-ini">Iniciante</span>
+          <div class="expand-hint"><span style="font-size:0.6rem;color:var(--sub)">⏱5:00 · 🪵</span>&nbsp;<span class="expand-arrow">▼</span></div>
+        </div>
+        <div class="preview-text">Pressão defensiva · Objetivo: ganhar espaço no mapa</div>
+      </div>
+
+      <div class="pros-cons">
+        <div class="pro">✓ Página mais compacta<br>✓ Foco ativo do usuário</div>
+        <div class="con">✗ Precisa 3 cliques pra ver tudo<br>✗ Menos imediato</div>
+      </div>
+    </div>
+  </div>
+
+</div>

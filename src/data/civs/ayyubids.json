@@ -1,0 +1,52 @@
+{
+  "id": "ayyubids",
+  "name": "Ayyubidas",
+  "icon": "🌟",
+  "region": "Oriente Médio / Norte da África",
+  "era": "Séc. XII–XIII",
+  "tier": "A",
+  "type": "DLC",
+  "playstyle": ["Wing unique", "Cavalaria rápida", "Flexível"],
+  "stats": { "attack": 87, "eco": 83, "defense": 78 },
+  "history": "A Dinastia Ayyubida, fundada pelo lendário Saladino, foi o maior poder do Oriente Médio no século XII. Saladino recapturou Jerusalém dos Cruzados em 1187 e foi reconhecido mesmo pelos inimigos como um líder de honra e genialidade militar. Os Ayyubidas unificaram Egito, Síria e partes da Mesopotâmia. Em AoE4, compartilham a mecânica de Wings dos Abassidas, mas com ênfase em cavalaria de guerreiros e unidades especializadas que refletem o exército islâmico de elite de Saladino.",
+  "advantages": [
+    { "icon": "🐎", "title": "Cavalaria de guerreiros veloz", "description": "Unidades de cavalaria Ayyubidas têm velocidade e poder de ataque superiores. Refletem o estilo de combate ágil que Saladino usou contra os Cruzados." },
+    { "icon": "🌟", "title": "Wings especializadas de combate", "description": "Wings únicas focadas em combate — diferente dos Abassidas, os Ayyubidas têm Wings que potencializam diretamente o poder militar em vez de economia." },
+    { "icon": "🏹", "title": "Arqueiros montados de alta qualidade", "description": "Horse Archers Ayyubidas têm mais precisão e dano. Excelente combinação de mobilidade e poder de fogo que é difícil de responder." }
+  ],
+  "builds": [
+    {
+      "name": "Cavalaria + Horse Archer Rush",
+      "difficulty": "Iniciante",
+      "steps": "Wing militar imediata · Cavalaria e Horse Archers em produção · Rush com mobilidade alta · Harass a distância com Horse Archers · Retirar se for engajado, voltar a atacar",
+      "goal": "Pressão constante com a mobilidade superior da cavalaria Ayyubida"
+    },
+    {
+      "name": "Combat Wing Specialization",
+      "difficulty": "Intermediário",
+      "steps": "Avaliar a composição inimiga · Wing de combate específica para o matchup · Mix de cavalaria pesada + Horse Archers · Timing attack calculado no Castle · Upgrades de cavalaria prioritários",
+      "goal": "Usar a Wing certa para criar a composição de exército ideal contra o adversário"
+    },
+    {
+      "name": "Saladino Imperial Push",
+      "difficulty": "Avançado",
+      "steps": "Eco sólida com Wing econômica no início · Transição para Wing militar no Castle/Imperial · Cavalaria de elite totalmente upgradada · Push com cavalaria pesada + Horse Archers em dois flancos simultâneos",
+      "goal": "Domínio total com cavalaria de elite no Imperial, atacando em múltiplos pontos"
+    }
+  ],
+  "strategies": [
+    { "name": "Guerrilla com Horse Archers", "description": "Horse Archers Ayyubidas são difíceis de pegar. Atire e recue constantemente — nunca fique parado. Essa abordagem de guerrilha desgasta o inimigo sem perder unidades." },
+    { "name": "Wing de combate vs Wing econômica", "description": "Contra adversários agressivos, Wing militar desde o início. Contra adversários defensivos que deixam crescer, Wing econômica para boom e depois ataque tardio esmagador." },
+    { "name": "Cavalaria pesada como finalizador", "description": "Horse Archers enfraquecem e distraem. Quando o inimigo se agrupa para responder aos arqueiros, charge com cavalaria pesada na flanco — combo letal." }
+  ],
+  "terrain": {
+    "favorable": [
+      { "icon": "🏜", "name": "Deserto e planícies áridas", "description": "Cavalaria veloz brilha em terreno aberto. O estilo de combate de Saladino foi refinado no deserto — mapas áridos são o habitat natural dos Ayyubidas." },
+      { "icon": "🌾", "name": "Mapas largos sem obstáculos", "description": "Espaço para manobras de cavalaria e Horse Archers. Quanto mais espaço, mais eficaz o estilo de guerrilha." }
+    ],
+    "unfavorable": [
+      { "icon": "🌲", "name": "Floresta densa", "description": "Cavalaria e Horse Archers perdem mobilidade e eficácia em terreno fechado. Facilita ao inimigo criar posições defensivas eficazes." },
+      { "icon": "🏰", "name": "Contra defesas pesadas com muitas towers", "description": "Cavalaria sofre contra towers defensivas. Requer siege para abrir caminho, o que não é o ponto forte dos Ayyubidas." }
+    ]
+  }
+}

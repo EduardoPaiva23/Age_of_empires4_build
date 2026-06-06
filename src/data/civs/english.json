@@ -1,0 +1,53 @@
+{
+  "id": "english",
+  "name": "Ingleses",
+  "icon": "🏹",
+  "region": "Europa Ocidental",
+  "era": "Séc. XI–XV",
+  "tier": "A",
+  "type": "Base",
+  "playstyle": ["Defesa", "Longbow", "Aldeões fortes"],
+  "stats": { "attack": 82, "eco": 80, "defense": 95 },
+  "history": "O Reino da Inglaterra medieval ficou famoso pelo uso devastador do arco longo (longbow) nas batalhas de Crécy, Poitiers e Agincourt contra os Franceses. Os arqueiros ingleses podiam disparar até 12 flechas por minuto, criando chuvas de projéteis que destruíam formações de cavalaria pesada. Em AoE4, os Ingleses têm aldeões que lutam melhor, farms permanentes e a capacidade única de construir Postos de Arco Longo, transformando qualquer ponto do mapa em uma posição defensiva formidável.",
+  "advantages": [
+    { "icon": "🏹", "title": "Network of Castles", "description": "Aldeões lutam com bônus extra de dano próximo a construções. Tornam qualquer invasão de base extremamente custosa para o oponente." },
+    { "icon": "🌾", "title": "Farms permanentes e eficientes", "description": "Farms inglesas não precisam ser replantadas e têm produção acelerada. Elimina o custo constante de madeira para replantar, liberando recursos para militar." },
+    { "icon": "⛺", "title": "Postos de Longbow (Landmark)", "description": "Council Hall produz Longbowmen 2x mais rápido. Criação de exército de arqueiros em escala incomparável no Feudal Age." }
+  ],
+  "builds": [
+    {
+      "name": "Man-at-Arms Rush",
+      "difficulty": "Iniciante",
+      "steps": "10 aldeões → comida · 2 aldeões → ouro · Avançar Feudal com 18 pop · Produzir Man-at-Arms imediato · 2–3 grupos de 4 Man-at-Arms para harass · Transição para Longbows no Castle",
+      "goal": "Pressão imediata com Man-at-Arms no Feudal, forçando o inimigo a gerar defesa prematura"
+    },
+    {
+      "name": "Longbow Feudal Boom",
+      "difficulty": "Intermediário",
+      "steps": "Priorizar Council Hall como Landmark de Feudal · Produção contínua de Longbowmen · Farms imediatas · Pressão a distância com Longbows no Feudal · Upgrades de arco prioritários · Castle boom enquanto pressiona",
+      "goal": "Dominar o Feudal com Longbowmen produzidos em dobro, enquanto a eco cresce via Farms"
+    },
+    {
+      "name": "Turtle + Castle Siege",
+      "difficulty": "Intermediário",
+      "steps": "Defesa total no Feudal · Máximo de Farms e aldeões · White Tower Landmark para defesa extrema · Castle Age com trebuchets e Longbows · Ataque organizado com proteção de siege · Nunca permitir que o inimigo respire",
+      "goal": "Vencer pelo controle de recursos e superioridade de siege no Castle/Imperial"
+    }
+  ],
+  "strategies": [
+    { "name": "Defesa em profundidade", "description": "Construa palisades e towers nos pontos de entrada do mapa. Aldeões lutam bem próximos a estruturas, então qualquer ataque à base custa caro para o adversário." },
+    { "name": "Controle de recursos com Farms", "description": "Com Farms permanentes, foque em crescer a economia enquanto mantém pressão leve com Longbows. O volume de comida gerado cria uma vantagem de unidades no longo prazo." },
+    { "name": "Longbow Micro", "description": "Longbowmen têm range superior. Posicione-os sempre fora do alcance inimigo, atirando de longe. Evite combate corpo-a-corpo com eles — seu valor está no range e na cadência de tiro." }
+  ],
+  "terrain": {
+    "favorable": [
+      { "icon": "🌾", "name": "Mapas com muitas planícies para farms", "description": "Farms permanentes rendem mais em posições estáveis. Mapas abertos com espaço para expandir a base são ideais." },
+      { "icon": "🏰", "name": "Mapas com chokes estreitos", "description": "Longbowmen destroem inimigos em passagens estreitas onde não podem se espalhar para flanquear." },
+      { "icon": "🌳", "name": "Florestas como proteção natural", "description": "Árvores formam defesa natural ao redor da base, canalizando ataques para pontos defensivos dos Ingleses." }
+    ],
+    "unfavorable": [
+      { "icon": "🏹", "name": "Mapas abertos sem recursos para farms", "description": "Sem espaço para farms, a economia perde muito de seu diferencial competitivo." },
+      { "icon": "🏇", "name": "Contra civs de cavalaria rápida", "description": "Cavalaria pesada que chega aos Longbowmen os destrói. Requer suporte de Man-at-Arms para proteção." }
+    ]
+  }
+}

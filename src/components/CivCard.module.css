@@ -1,0 +1,143 @@
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px;
+  cursor: pointer;
+  position: relative;
+  transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s;
+  overflow: hidden;
+}
+
+.card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, var(--accent), var(--accent-hover));
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+.card:hover {
+  border-color: var(--accent);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 30px rgba(59, 130, 246, 0.15);
+}
+
+.card:hover::before {
+  opacity: 1;
+}
+
+.tierBadge {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: var(--radius-sm);
+  letter-spacing: 0.5px;
+}
+
+.tierS { background: var(--tier-s); color: #ede9fe; }
+.tierA { background: var(--tier-a); color: #bfdbfe; }
+.tierB { background: var(--tier-b); color: #6ee7b7; }
+.tierC { background: var(--tier-c); color: #fde68a; }
+
+.typeBadge {
+  position: absolute;
+  top: 38px;
+  right: 14px;
+  font-size: 9px;
+  font-weight: 600;
+  padding: 2px 6px;
+  border-radius: var(--radius-sm);
+  background: var(--surface-2);
+  color: var(--muted);
+  border: 1px solid var(--border);
+  letter-spacing: 0.5px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+  padding-right: 60px;
+}
+
+.icon {
+  font-size: 28px;
+  width: 46px;
+  height: 46px;
+  background: var(--bg);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border: 1px solid var(--border);
+}
+
+.name {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 3px;
+}
+
+.region {
+  font-size: 11px;
+  color: var(--subtle);
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-bottom: 14px;
+}
+
+.tag {
+  font-size: 10px;
+  font-weight: 600;
+  padding: 3px 9px;
+  border-radius: var(--radius-full);
+}
+
+.tagBlue { background: var(--tag-blue-bg); color: var(--tag-blue-text); }
+.tagGreen { background: var(--tag-green-bg); color: var(--tag-green-text); }
+.tagOrange { background: var(--tag-orange-bg); color: var(--tag-orange-text); }
+.tagPurple { background: var(--tag-purple-bg); color: var(--tag-purple-text); }
+
+.stats {
+  display: flex;
+  gap: 6px;
+}
+
+.stat {
+  flex: 1;
+  background: var(--bg);
+  border-radius: var(--radius-sm);
+  padding: 7px 6px;
+  text-align: center;
+  border: 1px solid var(--border);
+}
+
+.statVal {
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--accent);
+  line-height: 1;
+}
+
+.statLabel {
+  font-size: 9px;
+  color: var(--subtle);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-top: 3px;
+}

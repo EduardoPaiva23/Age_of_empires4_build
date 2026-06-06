@@ -1,0 +1,52 @@
+{
+  "id": "japanese",
+  "name": "Japoneses",
+  "icon": "⛩",
+  "region": "Asia Oriental (Japão)",
+  "era": "Séc. XII–XVI",
+  "tier": "A",
+  "type": "DLC",
+  "playstyle": ["Samurais", "Monastérios", "Defesa intensa"],
+  "stats": { "attack": 90, "eco": 78, "defense": 88 },
+  "history": "O Japão medieval foi moldado pelos samurais — guerreiros de elite regidos pelo código Bushido, que valorizava honra, lealdade e maestria no combate. Os xogunatos (governos militares) dominaram o Japão por séculos, com os Clãs Minamoto, Taira e Tokugawa travando guerras que definiram o país. Em AoE4, os Japoneses têm um dos exércitos mais poderosos em duelos diretos: Samurais que contra-atacam ao serem atingidos, monastérios que geram bônus únicos e uma defesa de base impenetrável.",
+  "advantages": [
+    { "icon": "⚔", "title": "Samurai com counter-attack", "description": "Samurais contra-atacam automaticamente ao receber dano, causando dano extra ao atacante. Duelos diretos são extremamente favoráveis para os Japoneses." },
+    { "icon": "⛩", "title": "Monastérios Shinto", "description": "Monastérios japoneses concedem bônus de cura e buffs para as unidades próximas. Mantém o exército no campo por mais tempo sem precisar recuar." },
+    { "icon": "🏯", "title": "Castelos ultra-resistentes", "description": "Construções japonesas têm mais HP e resistência. A base é extremamente cara de atacar frontalmente." }
+  ],
+  "builds": [
+    {
+      "name": "Samurai Feudal Rush",
+      "difficulty": "Iniciante",
+      "steps": "Eco sólida · Samurais no Feudal imediatamente · Pressão com 2–3 grupos de Samurais · Monastério para cura em campo · Harass constante — Samurais vencem quase todos os duelos 1v1",
+      "goal": "Usar o counter-attack dos Samurais para dominar qualquer confronto direto no Feudal"
+    },
+    {
+      "name": "Castle Defense + Push",
+      "difficulty": "Intermediário",
+      "steps": "Defesa sólida no Feudal · Castle Age com monastérios ativos · Samurais fully-upgraded · Push organizado com monastério de suporte · Ataque único devastador quando o exército está completo",
+      "goal": "Acumular poder militar enquanto se defende, então atacar com força esmagadora"
+    },
+    {
+      "name": "Yumi Archer + Samurai Combo",
+      "difficulty": "Avançado",
+      "steps": "Yumi Archers (arqueiros exclusivos) em produção · Samurais na linha de frente · Archers cobrindo os Samurais · Monastério para sustain em campo · Batalha organizada com formação clara",
+      "goal": "Combo de ranged + melee que cobre fraquezas mútuas — os archers protegem Samurais de kite, Samurais protegem archers"
+    }
+  ],
+  "strategies": [
+    { "name": "Nunca recue desnecessariamente", "description": "Samurais com counter-attack ganham de desgaste. Diferente de outras civs onde recuar é bom, mantenha os Samurais no combate — cada golpe recebido é devolvido com dano extra." },
+    { "name": "Monastério como suporte móvel", "description": "Mova monastérios próximos ao front de combate. A cura e os buffs mantêm seu exército no campo por muito mais tempo, reduzindo a necessidade de reposição de unidades." },
+    { "name": "Turtle + Timing Attack", "description": "A base japonesa é cara de atacar. Deixe o inimigo gastar recursos tentando invadir, então contra-ataque quando ele estiver enfraquecido com um exército completo e upgradado." }
+  ],
+  "terrain": {
+    "favorable": [
+      { "icon": "🏔", "name": "Terreno montanhoso com chokes", "description": "Samurais brilham em passagens estreitas onde o counter-attack não pode ser contornado. Inimigos são forçados ao combate direto." },
+      { "icon": "🌲", "name": "Floresta para proteção de base", "description": "Florestas canalizam ataques para pontos defensivos, onde os Japoneses são mais eficientes." }
+    ],
+    "unfavorable": [
+      { "icon": "🌾", "name": "Planícies abertas contra arqueiros em massa", "description": "Em campo aberto, arqueiros podem kitar Samurais sem receber o counter-attack. Requer Yumi Archers para cobrir." },
+      { "icon": "🏇", "name": "Contra rush de cavalaria rápida", "description": "Cavalaria pode evitar o counter-attack dos Samurais atacando e recuando rapidamente. Requer Spearmen para suporte." }
+    ]
+  }
+}

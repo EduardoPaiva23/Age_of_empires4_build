@@ -1,0 +1,53 @@
+{
+  "id": "jeanne-darc",
+  "name": "Joana d'Arc",
+  "icon": "⚜",
+  "region": "França",
+  "era": "Séc. XV",
+  "tier": "B",
+  "type": "Variante",
+  "variantOf": "french",
+  "playstyle": ["Hero único", "Inspiração", "Defesa de território"],
+  "stats": { "attack": 83, "eco": 80, "defense": 85 },
+  "history": "Joana d'Arc foi uma camponesa francesa que liderou os exércitos da França na Guerra dos Cem Anos contra os ingleses, guiada por visões divinas. Libertou Orléans do cerco inglês em 1429 e coroou o rei Carlos VII em Reims. Capturada pelos Borgonheses, foi julgada e queimada viva em 1431 com apenas 19 anos. Em AoE4, ela é uma civilização variante dos Franceses centrada em sua própria figura como Herói — uma unidade única que cresce em poder ao longo da partida e inspira todo o exército ao redor.",
+  "advantages": [
+    { "icon": "⚜", "title": "Joana como Herói único no campo", "description": "Joana d'Arc é uma unidade Hero que evolui ao longo da partida. Quanto mais ela combate, mais forte se torna — e ela inspira unidades aliadas próximas." },
+    { "icon": "✨", "title": "Bônus de inspiração para o exército", "description": "Unidades próximas a Joana recebem buffs de ataque e velocidade. Manter Joana no front ativo é crucial para maximizar o poder do exército." },
+    { "icon": "🏰", "title": "Fortalezas de defesa de território", "description": "Joana especializa-se em defender território. Fortifications exclusivas da civ são mais baratas e resistentes quando Joana está na área." }
+  ],
+  "builds": [
+    {
+      "name": "Joana no Feudal Rush",
+      "difficulty": "Iniciante",
+      "steps": "Joana como unidade central imediata · Cavalaria + Joana em pressão constante · Manter Joana em combate para evoluí-la · Inspiração ativa no front · Harass com mobilidade superior",
+      "goal": "Joana evoluindo em combate enquanto pressiona — quanto mais luta, mais forte fica"
+    },
+    {
+      "name": "Joana Evolved Castle Push",
+      "difficulty": "Intermediário",
+      "steps": "Joana evoluída até Nível 3 no Feudal · Fast Castle · Exército de cavalaria reunido ao redor de Joana · Push com inspiração ativa em todo o exército · Cavalaria com buffs esmagando a defesa inimiga",
+      "goal": "Joana de alto nível inspirando cavalaria pesada — combo devastador no Castle Age"
+    },
+    {
+      "name": "Territory Defense + Counter",
+      "difficulty": "Avançado",
+      "steps": "Fortifications de defesa em pontos chave · Joana como unidade de resposta rápida · Defender com estruturas enquanto Joana aumenta de nível · Contra-atacar com Joana totalmente evoluída · Aproveitamento máximo da inspiração",
+      "goal": "Usar a defesa para evoluir Joana sem risco, então atacar com o herói no auge do poder"
+    }
+  ],
+  "strategies": [
+    { "name": "Manter Joana em combate constante", "description": "Joana só evolui em combate. Nunca a deixe parada — mesmo pequenos combates contra unidades inimigas ou durante harass contribuem para sua evolução." },
+    { "name": "Posicionar Joana no centro do exército", "description": "A aura de inspiração tem um raio. Posicione Joana no centro do grupo de combate para que todas as unidades se beneficiem dos buffs simultaneamente." },
+    { "name": "Proteger Joana como prioridade", "description": "Joana é poderosa mas não imortal. Se ela morrer, o exército perde os buffs de inspiração e você perde a progressão de nível. Proteja-a com unidades em volta." }
+  ],
+  "terrain": {
+    "favorable": [
+      { "icon": "🏰", "name": "Mapas com pontos defensivos", "description": "As Fortifications exclusivas de Joana brilham em posições defensivas. Terreno que naturalmente canaliza ataques para chokes é ideal." },
+      { "icon": "🌾", "name": "Mapas com combates frequentes", "description": "Joana evolui com combate. Mapas que incentivam confrontos frequentes no Feudal/Castle aceleram a evolução do Herói." }
+    ],
+    "unfavorable": [
+      { "icon": "🌊", "name": "Mapas de ilha com foco naval", "description": "Joana não tem vantagem no naval. Partidas disputadas principalmente na água não aproveitam o potencial do herói." },
+      { "icon": "🏹", "name": "Contra rush de arqueiros em massa", "description": "Joana pode ser fochada por arqueiros. Sem proteção adequada, ela é eliminada antes de evoluir suficientemente." }
+    ]
+  }
+}

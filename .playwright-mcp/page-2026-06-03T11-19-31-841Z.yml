@@ -1,0 +1,166 @@
+- generic [ref=e2]:
+  - navigation [ref=e3]:
+    - link "⚔ AOE4 GUIDE" [ref=e4] [cursor=pointer]:
+      - /url: /
+      - generic [ref=e5]: ⚔
+      - text: AOE4
+      - generic [ref=e6]: GUIDE
+    - link "Civilizações" [ref=e8] [cursor=pointer]:
+      - /url: /
+  - generic [ref=e10]:
+    - link "← Civilizações" [ref=e11] [cursor=pointer]:
+      - /url: /
+    - generic [ref=e12]:
+      - generic [ref=e13]: 🏹
+      - generic [ref=e14]:
+        - heading "Mongóis" [level=1] [ref=e15]
+        - paragraph [ref=e16]: Asia Central · Séc. XIII
+        - generic [ref=e17]:
+          - generic [ref=e18]: Rush
+          - generic [ref=e19]: Cavalaria
+          - generic [ref=e20]: Mobilidade
+      - generic [ref=e21]:
+        - generic [ref=e22]:
+          - generic [ref=e23]: "98"
+          - generic [ref=e24]: Ataque
+        - generic [ref=e25]:
+          - generic [ref=e26]: "71"
+          - generic [ref=e27]: Eco
+        - generic [ref=e28]:
+          - generic [ref=e29]: "58"
+          - generic [ref=e30]: Defesa
+  - generic [ref=e31]:
+    - complementary [ref=e32]:
+      - navigation [ref=e33]:
+        - button "📜 Histórico" [ref=e34] [cursor=pointer]:
+          - generic [ref=e35]: 📜
+          - generic [ref=e36]: Histórico
+        - button "⭐ Vantagens" [ref=e37] [cursor=pointer]:
+          - generic [ref=e38]: ⭐
+          - generic [ref=e39]: Vantagens
+        - button "⚡ Top 3 Builds" [ref=e40] [cursor=pointer]:
+          - generic [ref=e41]: ⚡
+          - generic [ref=e42]: Top 3 Builds
+        - button "🎯 Estratégias" [ref=e43] [cursor=pointer]:
+          - generic [ref=e44]: 🎯
+          - generic [ref=e45]: Estratégias
+        - button "🗺 Terreno" [ref=e46] [cursor=pointer]:
+          - generic [ref=e47]: 🗺
+          - generic [ref=e48]: Terreno
+    - generic [ref=e49]:
+      - generic [ref=e50]:
+        - generic [ref=e51]:
+          - generic [ref=e52]: 📜
+          - generic [ref=e53]:
+            - heading "Contexto Histórico" [level=2] [ref=e54]
+            - paragraph [ref=e55]: Origem e identidade da civilização
+        - paragraph [ref=e56]: O Império Mongol, fundado por Gengis Khan no início do século XIII, tornou-se o maior império contíguo da história humana. Os mongóis eram mestres da guerra de movimento, combinando velocidade devastadora com arqueiros a cavalo altamente treinados. Sua capacidade de desmontar e reposicionar acampamentos inteiros permitia mobilidade sem precedentes. Em AoE4, essa herança se reflete em edifícios móveis, caça duplicada e cavalaria naturalmente mais rápida, tornando os Mongóis a civ de rush por excelência.
+      - generic [ref=e57]:
+        - generic [ref=e58]:
+          - generic [ref=e59]: ⭐
+          - generic [ref=e60]:
+            - heading "Top 3 Vantagens" [level=2] [ref=e61]
+            - paragraph [ref=e62]: Pontos fortes no multiplayer
+        - generic [ref=e63]:
+          - generic [ref=e64]:
+            - generic [ref=e65]: 🏇
+            - generic [ref=e66]:
+              - generic [ref=e67]: Cavalaria mais rápida do jogo
+              - generic [ref=e68]: Lanceiros e Arqueiros a Cavalo com +15% de velocidade base. Permite cercar, flanquear e escapar com facilidade de qualquer combate.
+          - generic [ref=e69]:
+            - generic [ref=e70]: 🏕
+            - generic [ref=e71]:
+              - generic [ref=e72]: Edifícios completamente móveis
+              - generic [ref=e73]: Praticamente todos os edifícios, incluindo o Town Center (Ger), podem ser desmontados e reposicionados. Adaptação total a qualquer mapa ou situação.
+          - generic [ref=e74]:
+            - generic [ref=e75]: 🥩
+            - generic [ref=e76]:
+              - generic [ref=e77]: Caça duplicada
+              - generic [ref=e78]: Hunters coletam carne de animais 2x mais rápido que outras civs, abrindo uma economia agressiva no Feudal com menos aldeões necessários.
+      - generic [ref=e79]:
+        - generic [ref=e80]:
+          - generic [ref=e81]: ⚡
+          - generic [ref=e82]:
+            - heading "Top 3 Builds Order" [level=2] [ref=e83]
+            - paragraph [ref=e84]: Sequências de abertura mais usadas no competitivo
+        - generic [ref=e85]:
+          - generic [ref=e86]:
+            - generic [ref=e87]:
+              - generic [ref=e88]: "1"
+              - generic [ref=e89]: Scouts Rush (Feudal Agressivo)
+              - generic [ref=e90]: Iniciante
+            - paragraph [ref=e91]: 6 aldeões → caça · 3 aldeões → madeira · Avançar Feudal com 16 pop · Stall no Ger para garantir comida · Produzir Scouts em loop imediato ao chegar no Feudal · Harass constante nos aldeões inimigos
+            - generic [ref=e92]: 🎯 Pressão imediata no Feudal Age, impedir expansão econômica do adversário
+          - generic [ref=e93]:
+            - generic [ref=e94]:
+              - generic [ref=e95]: "2"
+              - generic [ref=e96]: Fast Castle + Mangudai
+              - generic [ref=e97]: Intermediário
+            - paragraph [ref=e98]: Caça máxima até 22 pop · Avançar Feudal sem construir militar · Skip total do Feudal militar · Castle direto com comida e ouro · Mangudai em massa logo ao chegar no Castle · Upgrades de cavalaria prioritários
+            - generic [ref=e99]: 🎯 Domínio total no Castle Age com a unidade mais poderosa dos Mongóis — o Mangudai
+          - generic [ref=e100]:
+            - generic [ref=e101]:
+              - generic [ref=e102]: "3"
+              - generic [ref=e103]: Ovoo Double Production
+              - generic [ref=e104]: Avançado
+            - paragraph [ref=e105]: "Colocar Ger sobre pedra (Ovoo ativado) · Dupla produção de unidades militares via Ovoo gastando pedra · Eco balanceada: ouro + pedra prioritários · Timing attack com flood de unidades no Castle/Imperial · Manter pressão contínua para não dar tempo de eco ao oponente"
+            - generic [ref=e106]: 🎯 Flooding de unidades via mecânica exclusiva do Ovoo para sobrepor o adversário com quantidade
+      - generic [ref=e107]:
+        - generic [ref=e108]:
+          - generic [ref=e109]: 🎯
+          - generic [ref=e110]:
+            - heading "Estratégias de Jogo" [level=2] [ref=e111]
+            - paragraph [ref=e112]: Comportamento e decisões durante a partida
+        - generic [ref=e113]:
+          - generic [ref=e114]:
+            - generic [ref=e115]: "1"
+            - generic [ref=e116]:
+              - generic [ref=e117]: Harass e Kite constante
+              - generic [ref=e118]: Com a velocidade superior, mantenha pressão constante nos trabalhadores inimigos no Feudal. Nunca fique parado — ataque, recue ao ser engajado, e volte. O objetivo é desacelerar a eco adversária sem perder unidades.
+          - generic [ref=e119]:
+            - generic [ref=e120]: "2"
+            - generic [ref=e121]:
+              - generic [ref=e122]: Reposicionamento de Ger
+              - generic [ref=e123]: Mova o Town Center para posições de recursos ricos (próximo a caça abundante ou pedra) conforme a partida avança. Isso reduz o tempo de caminhada dos aldeões e aumenta a eficiência econômica dramaticamente.
+          - generic [ref=e124]:
+            - generic [ref=e125]: "3"
+            - generic [ref=e126]:
+              - generic [ref=e127]: Split attack em dois flancos
+              - generic [ref=e128]: Com Mangudais no Castle Age, ataque simultâneo em dois flancos. O inimigo raramente tem exército suficiente para cobrir ambos os pontos, forçando decisões difíceis e perdas de aldeões.
+      - generic [ref=e129]:
+        - generic [ref=e130]:
+          - generic [ref=e131]: 🗺
+          - generic [ref=e132]:
+            - heading "Terrenos Favoráveis" [level=2] [ref=e133]
+            - paragraph [ref=e134]: Mapas que potencializam ou prejudicam esta civ
+        - generic [ref=e135]:
+          - generic [ref=e136]: ✅ Favoráveis
+          - generic [ref=e137]:
+            - generic [ref=e138]:
+              - generic [ref=e139]: 🌾
+              - generic [ref=e140]:
+                - generic [ref=e141]: Planícies abertas
+                - generic [ref=e142]: Máximo aproveitamento da velocidade de cavalaria. Sem obstáculos para flanquear e perseguir unidades inimigas.
+            - generic [ref=e143]:
+              - generic [ref=e144]: 🏜
+              - generic [ref=e145]:
+                - generic [ref=e146]: Mapas áridos com caça
+                - generic [ref=e147]: Alta densidade de recursos de caça potencializa a economia de aldeões por caça duplicada dos Mongóis.
+            - generic [ref=e148]:
+              - generic [ref=e149]: 🗺
+              - generic [ref=e150]:
+                - generic [ref=e151]: Mapas grandes
+                - generic [ref=e152]: Espaço para manobras extensas favorece a mobilidade extrema. Dificulta o adversário de criar linhas defensivas eficazes.
+        - generic [ref=e153]:
+          - generic [ref=e154]: ❌ Desfavoráveis
+          - generic [ref=e155]:
+            - generic [ref=e156]:
+              - generic [ref=e157]: 🌲
+              - generic [ref=e158]:
+                - generic [ref=e159]: Floresta densa
+                - generic [ref=e160]: Restringe severamente a mobilidade da cavalaria, neutralizando o principal diferencial estratégico dos Mongóis.
+            - generic [ref=e161]:
+              - generic [ref=e162]: 🏔
+              - generic [ref=e163]:
+                - generic [ref=e164]: Mapas com choke points
+                - generic [ref=e165]: Passagens estreitas anulam flanqueamento. O inimigo pode defender com poucos soldados contra sua cavalaria.

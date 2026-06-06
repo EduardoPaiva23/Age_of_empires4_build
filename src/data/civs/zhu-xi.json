@@ -1,0 +1,53 @@
+{
+  "id": "zhu-xi",
+  "name": "Legado de Zhu Xi",
+  "icon": "📜",
+  "region": "China (Sul)",
+  "era": "Séc. XII–XIII",
+  "tier": "B",
+  "type": "Variante",
+  "variantOf": "chinese",
+  "playstyle": ["Filosofia", "Infantaria de elite", "Tecnologias únicas"],
+  "stats": { "attack": 80, "eco": 88, "defense": 82 },
+  "history": "Zhu Xi foi o filósofo neoconfucionista mais influente da China, cujo pensamento moldou a cultura chinesa por séculos. Sua escola enfatizava o desenvolvimento da virtude, do conhecimento e da harmonia social. Em AoE4, o Legado de Zhu Xi é uma variante dos Chineses que substitui o Dynasty System por uma filosofia de acumulação de sabedoria — pesquisas filosóficas que fortalecem gradualmente todas as unidades e a economia, criando um crescimento linear constante em vez dos picos de poder das Dynasties.",
+  "advantages": [
+    { "icon": "📚", "title": "Acumulação de Sabedoria", "description": "Pesquisas filosóficas acumulam bônus permanentes para todas as unidades. Diferente das Dynasties, o poder cresce de forma linear e consistente." },
+    { "icon": "⚔", "title": "Imperial Guard — infantaria de elite", "description": "Imperial Guard é exclusivo de Zhu Xi — infantaria de elite com atributos superiores que refletem a excelência filosófica e marcial." },
+    { "icon": "🏯", "title": "Construções mais resistentes", "description": "Edifícios têm mais HP graças à filosofia de construção robusta. Base mais resistente sem custo adicional de recursos." }
+  ],
+  "builds": [
+    {
+      "name": "Wisdom Accumulation Boom",
+      "difficulty": "Iniciante",
+      "steps": "Pesquisas filosóficas prioritárias desde o início · Eco crescente com bônus acumulados · Castle defensivo · Imperial Guard em produção · Push quando poder acumulado for dominante",
+      "goal": "Crescimento linear consistente — sem picos, sem quedas, sempre ficando mais forte"
+    },
+    {
+      "name": "Imperial Guard Rush Castle",
+      "difficulty": "Intermediário",
+      "steps": "Eco eficiente · Pesquisas de sabedoria acumulando · Castle Age imediato · Imperial Guards em produção · Push com infantaria de elite bufada pelas pesquisas filosóficas",
+      "goal": "Imperial Guards com bônus acumulados de Sabedoria são devastadores — combinação de elite com buffs"
+    },
+    {
+      "name": "Full Wisdom Imperial",
+      "difficulty": "Avançado",
+      "steps": "Máximo de pesquisas filosóficas em fila · Eco e militar paralelos · Imperial Age com sabedoria máxima acumulada · Exército de Imperial Guards totalmente buffados · Domínio absoluto no longo prazo",
+      "goal": "Com sabedoria máxima acumulada, o exército de Zhu Xi no Imperial é praticamente imbatível"
+    }
+  ],
+  "strategies": [
+    { "name": "Nunca pare de pesquisar", "description": "As pesquisas filosóficas são cumulativas — cada uma torna permanentemente todas as unidades mais fortes. Mantenha a fila de pesquisa sempre cheia." },
+    { "name": "Defesa no início, domínio no final", "description": "Zhu Xi é uma civ de late game. Defenda-se nos primeiros Ages enquanto acumula sabedoria, e ataque quando os bônus fizerem suas unidades superiores." },
+    { "name": "Imperial Guards como tropa principal", "description": "Não dilua o exército com muitos tipos de unidades. Imperial Guards com sabedoria máxima são sua win condition — produza-os em massa." }
+  ],
+  "terrain": {
+    "favorable": [
+      { "icon": "🏰", "name": "Terreno defensivo para crescer", "description": "Precisa de tempo para acumular bônus filosóficos. Terreno defensivo com chokes facilita a defesa inicial." },
+      { "icon": "🌾", "name": "Mapas com recursos abundantes", "description": "Pesquisas filosóficas custam recursos. Mapas ricos permitem manter a fila de sabedoria sempre ativa." }
+    ],
+    "unfavorable": [
+      { "icon": "⚡", "name": "Contra rush muito precoce", "description": "Antes de acumular bônus filosóficos significativos, as unidades de Zhu Xi são mediocres. Pressão precoce intensa é o counter principal." },
+      { "icon": "🏹", "name": "Partidas curtas agressivas", "description": "O poder de Zhu Xi cresce ao longo do tempo. Partidas que terminam no Feudal ou no início do Castle não dão tempo para os bônus acumularem." }
+    ]
+  }
+}

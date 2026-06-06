@@ -1,0 +1,52 @@
+{
+  "id": "rus",
+  "name": "Rus",
+  "icon": "🐻",
+  "region": "Europa Oriental",
+  "era": "Séc. IX–XV",
+  "tier": "A",
+  "type": "Base",
+  "playstyle": ["Caça", "Cavalaria", "Expansão"],
+  "stats": { "attack": 88, "eco": 82, "defense": 75 },
+  "history": "Os Rus eram guerreiros escandinavos que fundaram os primeiros estados eslavos ao longo dos rios da Europa Oriental, criando rotas comerciais entre o Báltico e Bizâncio. Eram caçadores e guerreiros habilidosos, construindo fortalezas de madeira chamadas kremlins. Em AoE4, os Rus geram ouro passivo caçando animais selvagens e construindo Hunting Cabins próximas a florestas, tornando-os a civ de caça e expansão mais eficiente. Sua cavalaria pesada (Druzhina) é devastadora no campo de batalha.",
+  "advantages": [
+    { "icon": "🐺", "title": "Ouro pela caça", "description": "Cada animal abatido gera ouro passivo. Hunting Cabins próximas a florestas geram recursos automaticamente, criando uma economia paralela única." },
+    { "icon": "⚔", "title": "Druzhina — cavalaria de elite", "description": "Cavalaria pesada russa com bônus de dano. Uma das infantarias a cavalo mais poderosas do jogo quando totalmente upgradada." },
+    { "icon": "🏯", "title": "Fortresses como posições avançadas", "description": "Rus podem construir Fortresses (fortalezas de madeira) em posições avançadas, criando pontos de produção militar no mapa inimigo." }
+  ],
+  "builds": [
+    {
+      "name": "Caça + Expansão agressiva",
+      "difficulty": "Iniciante",
+      "steps": "Máximo de caçadores no início · Hunting Cabins nas florestas · Ouro pela caça financiando militar · Scouts e cavalaria leve para expansão territorial · Controle do mapa cedo",
+      "goal": "Expandir o controle de território usando o ouro passivo da caça para financiar militar"
+    },
+    {
+      "name": "Druzhina Castle Rush",
+      "difficulty": "Intermediário",
+      "steps": "Eco de caça no Feudal · Fast Castle · Druzhina em produção imediata · Upgrades de cavalaria prioritários · Push agressivo com grupo de Druzhinas · Fortress em posição avançada para produção no mapa",
+      "goal": "Força de Druzhinas no Castle Age — a cavalaria pesada mais forte desta fase"
+    },
+    {
+      "name": "Fortress Forward Production",
+      "difficulty": "Avançado",
+      "steps": "Eco sólida · Fortress em posição estratégica próxima ao inimigo · Produção de unidades na Fortress · Pressão contínua de múltiplos pontos · Ouro da caça financiando produção constante na Fortress",
+      "goal": "Criar ponto de produção avançado que o inimigo é obrigado a destruir, criando pressão constante"
+    }
+  ],
+  "strategies": [
+    { "name": "Controle de florestas e caça", "description": "As florestas são recursos dos Rus. Expanda cedo para controlar zonas de caça e posicionar Hunting Cabins antes do oponente. Perder florestas significa perder ouro passivo." },
+    { "name": "Micro de caçadores", "description": "Mantenha caçadores sempre ativos. Cada animal morto gera ouro — aldões parados em caça são como minas de ouro que você não está usando." },
+    { "name": "Forward Fortress como pressão psicológica", "description": "Uma Fortress avançada força o inimigo a desviar recursos para destruí-la em vez de expandir. Mesmo se destruída, o tempo que o inimigo gastou combatendo ela foi ganho para sua eco." }
+  ],
+  "terrain": {
+    "favorable": [
+      { "icon": "🌲", "name": "Florestas abundantes", "description": "Hunting Cabins próximas a florestas maximizam a geração de ouro passivo — o principal diferencial econômico dos Rus." },
+      { "icon": "🦌", "name": "Mapas com muita caça", "description": "Mais animais para caçar = mais ouro. Os Rus escalam melhor quando há caça em abundância no mapa." }
+    ],
+    "unfavorable": [
+      { "icon": "🏜", "name": "Mapas áridos sem florestas", "description": "Sem florestas e caça, o mecanismo de ouro passivo dos Rus não funciona. Ficam com uma eco abaixo da média." },
+      { "icon": "🌊", "name": "Ilhas isoladas", "description": "Rus são fortes em terra. Mapas insulares limitam a expansão territorial que é o coração da estratégia russa." }
+    ]
+  }
+}

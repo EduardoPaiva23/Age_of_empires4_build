@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #0f172a; font-family: 'Segoe UI', system-ui, sans-serif; color: #f1f5f9; min-height: 100vh; }
+
+  nav {
+    background: #1e293b;
+    border-bottom: 1px solid #334155;
+    padding: 0 32px;
+    height: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky; top: 0; z-index: 10;
+  }
+  .logo { font-weight: 700; font-size: 16px; letter-spacing: 1px; }
+  .logo span { color: #3b82f6; }
+  .breadcrumb { font-size: 12px; color: #64748b; }
+  .breadcrumb a { color: #3b82f6; text-decoration: none; }
+
+  /* HERO DA CIV */
+  .civ-hero {
+    background: linear-gradient(135deg, #1e3a5f 0%, #0f172a 70%);
+    padding: 40px 32px 32px;
+    border-bottom: 1px solid #1e293b;
+    display: flex;
+    align-items: center;
+    gap: 28px;
+  }
+  .civ-icon-big { font-size: 56px; width: 80px; height: 80px; background: #0f172a; border-radius: 16px; display: flex; align-items: center; justify-content: center; border: 1px solid #334155; flex-shrink: 0; }
+  .civ-title h1 { font-size: 26px; font-weight: 800; margin-bottom: 4px; }
+  .civ-title .subtitle { color: #94a3b8; font-size: 13px; margin-bottom: 12px; }
+  .tags { display: flex; gap: 6px; flex-wrap: wrap; }
+  .tag { font-size: 11px; padding: 4px 10px; border-radius: 20px; font-weight: 600; }
+  .tag-blue { background: #1d4ed8; color: #bfdbfe; }
+  .tag-orange { background: #92400e; color: #fde68a; }
+  .tag-green { background: #065f46; color: #6ee7b7; }
+
+  .hero-stats { margin-left: auto; display: flex; gap: 12px; flex-shrink: 0; }
+  .hero-stat { background: #0f172a; border: 1px solid #334155; border-radius: 10px; padding: 12px 16px; text-align: center; min-width: 70px; }
+  .hero-stat-val { font-size: 22px; font-weight: 800; color: #3b82f6; }
+  .hero-stat-label { font-size: 10px; color: #64748b; text-transform: uppercase; letter-spacing: 0.5px; margin-top: 2px; }
+
+  /* LAYOUT PRINCIPAL */
+  .main-layout { display: flex; max-width: 1100px; margin: 0 auto; padding: 32px 24px; gap: 28px; }
+
+  /* SIDEBAR */
+  .sidebar { width: 200px; flex-shrink: 0; position: sticky; top: 72px; align-self: flex-start; }
+  .sidebar-nav { background: #1e293b; border: 1px solid #334155; border-radius: 10px; overflow: hidden; }
+  .nav-item { display: flex; align-items: center; gap: 10px; padding: 12px 16px; font-size: 13px; cursor: pointer; border-left: 3px solid transparent; transition: all 0.15s; color: #94a3b8; }
+  .nav-item:hover { background: #0f172a; color: #f1f5f9; }
+  .nav-item.active { background: #0f172a; color: #3b82f6; border-left-color: #3b82f6; font-weight: 600; }
+  .nav-item .icon { font-size: 15px; }
+
+  /* CONTEÚDO */
+  .content { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+
+  .section-card { background: #1e293b; border: 1px solid #334155; border-radius: 12px; padding: 24px; }
+  .section-header { display: flex; align-items: center; gap: 10px; margin-bottom: 16px; padding-bottom: 12px; border-bottom: 1px solid #334155; }
+  .section-icon { font-size: 18px; }
+  .section-title { font-size: 15px; font-weight: 700; }
+  .section-subtitle { font-size: 12px; color: #64748b; margin-top: 1px; }
+
+  /* HISTÓRICO */
+  .history-text { color: #94a3b8; font-size: 14px; line-height: 1.7; }
+
+  /* VANTAGENS */
+  .advantages { display: flex; flex-direction: column; gap: 10px; }
+  .advantage-item { display: flex; align-items: flex-start; gap: 12px; background: #0f172a; border-radius: 8px; padding: 12px; }
+  .adv-icon { font-size: 20px; flex-shrink: 0; }
+  .adv-title { font-size: 13px; font-weight: 600; margin-bottom: 3px; }
+  .adv-desc { font-size: 12px; color: #64748b; line-height: 1.5; }
+
+  /* BUILDS */
+  .builds { display: flex; flex-direction: column; gap: 12px; }
+  .build-card { background: #0f172a; border-radius: 8px; border-left: 3px solid #3b82f6; padding: 14px 16px; }
+  .build-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+  .build-name { font-size: 13px; font-weight: 700; }
+  .build-difficulty { font-size: 10px; padding: 2px 8px; border-radius: 10px; }
+  .diff-easy { background: #065f46; color: #6ee7b7; }
+  .diff-med { background: #92400e; color: #fde68a; }
+  .diff-hard { background: #7c3aed; color: #ede9fe; }
+  .build-steps { font-size: 12px; color: #64748b; line-height: 1.6; }
+  .build-goal { font-size: 11px; color: #3b82f6; margin-top: 6px; font-weight: 600; }
+
+  /* TERRENO */
+  .terrain-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .terrain-item { background: #0f172a; border-radius: 8px; padding: 12px; display: flex; align-items: center; gap: 10px; }
+  .terrain-icon { font-size: 22px; }
+  .terrain-name { font-size: 13px; font-weight: 600; }
+  .terrain-desc { font-size: 11px; color: #64748b; margin-top: 2px; }
+  .terrain-item.bad { opacity: 0.5; border: 1px dashed #334155; }
+  .terrain-item.bad .terrain-name { color: #ef4444; }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">⚔ AOE4 <span>GUIDE</span></div>
+  <div class="breadcrumb"><a href="#">Civilizações</a> › Mongóis</div>
+  <div></div>
+</nav>
+
+<!-- HERO -->
+<div class="civ-hero">
+  <div class="civ-icon-big">🏹</div>
+  <div class="civ-title">
+    <h1>Mongóis</h1>
+    <div class="subtitle">Nômade · Asia Central · Séc. XIII</div>
+    <div class="tags">
+      <span class="tag tag-blue">Rush</span>
+      <span class="tag tag-orange">Cavalaria Leve</span>
+      <span class="tag tag-green">Alta Mobilidade</span>
+    </div>
+  </div>
+  <div class="hero-stats">
+    <div class="hero-stat"><div class="hero-stat-val">98</div><div class="hero-stat-label">Ataque</div></div>
+    <div class="hero-stat"><div class="hero-stat-val">71</div><div class="hero-stat-label">Eco</div></div>
+    <div class="hero-stat"><div class="hero-stat-val">60</div><div class="hero-stat-label">Defesa</div></div>
+  </div>
+</div>
+
+<!-- MAIN -->
+<div class="main-layout">
+
+  <!-- SIDEBAR -->
+  <div class="sidebar">
+    <div class="sidebar-nav">
+      <div class="nav-item active"><span class="icon">📜</span> Histórico</div>
+      <div class="nav-item"><span class="icon">⭐</span> Vantagens</div>
+      <div class="nav-item"><span class="icon">⚡</span> Top 3 Builds</div>
+      <div class="nav-item"><span class="icon">🎯</span> Estratégias</div>
+      <div class="nav-item"><span class="icon">🗺</span> Terreno</div>
+    </div>
+  </div>
+
+  <!-- CONTEÚDO -->
+  <div class="content">
+
+    <!-- HISTÓRICO -->
+    <div class="section-card" id="historico">
+      <div class="section-header">
+        <span class="section-icon">📜</span>
+        <div>
+          <div class="section-title">Contexto Histórico</div>
+          <div class="section-subtitle">Origem e identidade da civilização</div>
+        </div>
+      </div>
+      <p class="history-text">
+        O Império Mongol, fundado por Gengis Khan no início do século XIII, tornou-se o maior império contíguo da história. Os mongóis eram mestres da cavalaria leve e da guerra de movimento, contornando exércitos inimigos com velocidade devastadora. Seu exército era composto por arqueiros a cavalo altamente treinados, capazes de disparar com precisão em movimento — uma vantagem decisiva contra forças mais pesadas e lentas.<br><br>
+        Em AoE4, os Mongóis refletem essa herança com mecânicas únicas: seus edifícios são desmontáveis e reposicionáveis, e suas unidades de cavalaria possuem bônus de velocidade e produção acelerada.
+      </p>
+    </div>
+
+    <!-- VANTAGENS -->
+    <div class="section-card" id="vantagens">
+      <div class="section-header">
+        <span class="section-icon">⭐</span>
+        <div>
+          <div class="section-title">Top 3 Vantagens</div>
+          <div class="section-subtitle">Pontos fortes no multiplayer</div>
+        </div>
+      </div>
+      <div class="advantages">
+        <div class="advantage-item">
+          <span class="adv-icon">🏇</span>
+          <div>
+            <div class="adv-title">Cavalaria mais rápida do jogo</div>
+            <div class="adv-desc">Lanceiros e Arqueiros a Cavalo com +15% de velocidade base. Permite cercar, flanquear e escapar com facilidade.</div>
+          </div>
+        </div>
+        <div class="advantage-item">
+          <span class="adv-icon">🏕</span>
+          <div>
+            <div class="adv-title">Edifícios móveis</div>
+            <div class="adv-desc">Praticamente todos os edifícios podem ser desmontados e reposicionados, incluindo a Ger (TC). Adaptação total ao mapa.</div>
+          </div>
+        </div>
+        <div class="advantage-item">
+          <span class="adv-icon">🥩</span>
+          <div>
+            <div class="adv-title">Caça duplicada</div>
+            <div class="adv-desc">Hunters coletam carne de animais 2x mais rápido. Abre uma economia de Feudal extremamente agressiva.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- BUILDS -->
+    <div class="section-card" id="builds">
+      <div class="section-header">
+        <span class="section-icon">⚡</span>
+        <div>
+          <div class="section-title">Top 3 Builds Order</div>
+          <div class="section-subtitle">Sequências de abertura mais usadas no competitivo</div>
+        </div>
+      </div>
+      <div class="builds">
+        <div class="build-card">
+          <div class="build-header">
+            <div class="build-name">1. Scouts Rush (Feudal Agressivo)</div>
+            <span class="build-difficulty diff-easy">Iniciante</span>
+          </div>
+          <div class="build-steps">
+            6 aldeões → caça · 3 aldeões → madeira · Avançar Feudal com 16 pop · Produzir Scouts em loop · Harass nos aldeões inimigos
+          </div>
+          <div class="build-goal">🎯 Objetivo: pressão imediata no Feudal, impedir expansão</div>
+        </div>
+        <div class="build-card" style="border-left-color: #10b981;">
+          <div class="build-header">
+            <div class="build-name">2. Fast Castle + Mangudai</div>
+            <span class="build-difficulty diff-med">Intermediário</span>
+          </div>
+          <div class="build-steps">
+            Caça máxima até 22 pop · Avançar Feudal sem militar · Castelo direto · Mangudai em massa + upgrades
+          </div>
+          <div class="build-goal" style="color:#10b981;">🎯 Objetivo: domínio total no Castle Age com a unidade mais forte dos Mongóis</div>
+        </div>
+        <div class="build-card" style="border-left-color: #f59e0b;">
+          <div class="build-header">
+            <div class="build-name">3. Ovoo Eco Boom</div>
+            <span class="build-difficulty diff-hard">Avançado</span>
+          </div>
+          <div class="build-steps">
+            Ovoo em pedra prioritário · Dupla produção de unidades militares via Ovoo · Eco balanceada com gold e pedra · Timing attack no Imperial
+          </div>
+          <div class="build-goal" style="color:#f59e0b;">🎯 Objetivo: flooding de unidades via mecânica exclusiva do Ovoo</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TERRENO -->
+    <div class="section-card" id="terreno">
+      <div class="section-header">
+        <span class="section-icon">🗺</span>
+        <div>
+          <div class="section-title">Terrenos Favoráveis</div>
+          <div class="section-subtitle">Mapas que potencializam ou prejudicam os Mongóis</div>
+        </div>
+      </div>
+      <div class="terrain-grid">
+        <div class="terrain-item">
+          <span class="terrain-icon">🌾</span>
+          <div>
+            <div class="terrain-name">Planícies abertas</div>
+            <div class="terrain-desc">Máximo aproveitamento da velocidade de cavalaria. Sem obstáculos para flanquear.</div>
+          </div>
+        </div>
+        <div class="terrain-item">
+          <span class="terrain-icon">🏜</span>
+          <div>
+            <div class="terrain-name">Mapas áridos largos</div>
+            <div class="terrain-desc">Muitos recursos de caça espalhados. Eco inicial poderosa.</div>
+          </div>
+        </div>
+        <div class="terrain-item bad">
+          <span class="terrain-icon">🌲</span>
+          <div>
+            <div class="terrain-name">Floresta densa</div>
+            <div class="terrain-desc">Restringe mobilidade. Neutraliza o principal diferencial.</div>
+          </div>
+        </div>
+        <div class="terrain-item bad">
+          <span class="terrain-icon">🏔</span>
+          <div>
+            <div class="terrain-name">Mapas com chokes</div>
+            <div class="terrain-desc">Passagens estreitas anulam flanqueamento. Desfavorável.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>

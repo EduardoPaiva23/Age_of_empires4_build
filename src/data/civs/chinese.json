@@ -1,0 +1,52 @@
+{
+  "id": "chinese",
+  "name": "Chineses",
+  "icon": "🐉",
+  "region": "Asia Oriental",
+  "era": "Séc. VII–XV",
+  "tier": "B",
+  "type": "Base",
+  "playstyle": ["Eco", "Boom", "Pólvora"],
+  "stats": { "attack": 78, "eco": 95, "defense": 80 },
+  "history": "A civilização chinesa é uma das mais antigas e sofisticadas do mundo, responsável por invenções que mudaram a história: pólvora, papel, imprensa e bússola. Durante as Dinastias Tang e Song, a China possuía a maior economia do mundo. Em AoE4, os Chineses refletem essa riqueza com Dynasty System — avançar por Ages desbloqueia Dynasties que trazem unidades e bônus únicos. São a civ de eco e pólvora por excelência, com acesso a units únicas de fogo e uma das melhores economias do jogo.",
+  "advantages": [
+    { "icon": "📈", "title": "Dynasty System — bônus por Age", "description": "Cada Dynasty (Tang, Song, Yuan, Ming) desbloqueia unidades e bônus exclusivos. Progressão natural que recompensa avançar de Age." },
+    { "icon": "💣", "title": "Pólvora e unidades de fogo únicas", "description": "Nest of Bees (foguetes múltiplos), Fire Lancer e bombas de fogo são exclusividades chinesas devastadoras em batalha." },
+    { "icon": "🏗", "title": "Economia de aldeões superior", "description": "Bônus de produção de aldeões e tecnologias econômicas exclusivas criam um boom econômico muito eficiente no mid game." }
+  ],
+  "builds": [
+    {
+      "name": "Song Dynasty Boom",
+      "difficulty": "Iniciante",
+      "steps": "Máximo de aldeões no Feudal · Ativar Song Dynasty ao avançar para Feudal · Bônus de farm e madeira · Castle Age direto com eco superior · Militar pesado no Castle com unidades de fogo",
+      "goal": "Crescimento econômico massivo usando os bônus da Song Dynasty para boom seguro"
+    },
+    {
+      "name": "Yuan Raider Rush",
+      "difficulty": "Intermediário",
+      "steps": "Eco sólida no Feudal · Castle Age com Yuan Dynasty · Yuan Raider (cavalaria pesada única) em produção · Timing attack com Raiders + suporte de archers · Controle de mapa com unidades móveis",
+      "goal": "Usar Yuan Raiders para pressão agressiva no Castle Age com a cavalaria exclusiva chinesa"
+    },
+    {
+      "name": "Imperial Nest of Bees",
+      "difficulty": "Avançado",
+      "steps": "Eco máxima Feudal/Castle · Defesa no Castle · Imperial Age com Ming Dynasty · Nest of Bees em produção · Bombas de Fogo + Nest of Bees como combo de siege · Ataque coordenado com exército completo",
+      "goal": "Devastar formações inimigas com Nest of Bees — o siege mais devastador do jogo em AoE"
+    }
+  ],
+  "strategies": [
+    { "name": "Ativar Dynasty corretamente", "description": "Nunca avance de Age sem planejar qual Dynasty ativar. Song Dynasty para eco, Yuan para pressão, Ming para dominância militar. A escolha errada desperdiça o principal diferencial dos Chineses." },
+    { "name": "Controle de mapa no mid game", "description": "Com a eco Song Dynasty, chegue ao Castle com mais recursos que o oponente. Use essa vantagem para construir mais militares e controlar pontos estratégicos antes do Imperial." },
+    { "name": "Pólvora como counter", "description": "Nest of Bees e Fire Lancers são devastadores contra formações densas de infantaria. Espere o inimigo agrupar unidades para maximizar o dano em área das armas de pólvora." }
+  ],
+  "terrain": {
+    "favorable": [
+      { "icon": "🌾", "name": "Mapas com muitas farms", "description": "Song Dynasty potencializa farms. Mapas com espaço agrícola abundante maximizam o bônus econômico." },
+      { "icon": "🏰", "name": "Mapas defensivos para crescer", "description": "Os Chineses precisam de tempo para o boom econômico. Mapas com chokes naturais facilitam a defesa enquanto crescem." }
+    ],
+    "unfavorable": [
+      { "icon": "🏇", "name": "Contra rush agressivo precoce", "description": "Se pressionados muito cedo antes de ativar o Dynasty System, os Chineses lutam para se defender sem o boom econômico estabelecido." },
+      { "icon": "🌊", "name": "Mapas com muita água", "description": "Os Chineses não têm um navy particularmente forte. Perder o controle da água isola a economia." }
+    ]
+  }
+}

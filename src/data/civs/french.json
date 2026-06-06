@@ -1,0 +1,52 @@
+{
+  "id": "french",
+  "name": "Franceses",
+  "icon": "⚜",
+  "region": "Europa Ocidental",
+  "era": "Séc. X–XV",
+  "tier": "A",
+  "type": "Base",
+  "playstyle": ["Cavalaria", "Eco", "Flexível"],
+  "stats": { "attack": 88, "eco": 85, "defense": 78 },
+  "history": "O Reino da França medieval foi marcado pela dominância da cavalaria pesada — os cavaleiros blindados que definiam o campo de batalha europeu. Os Franceses desenvolveram uma das economias mais sofisticadas da época, com redes comerciais que financiavam exércitos profissionais. Em AoE4, os Franceses recebem descontos em tecnologias no mercado, possuem cavalaria com velocidade de ataque superior, e sua Royal Knight é a unidade de cavalaria mais poderosa do Feudal Age, tornando-os a civ de cavalaria mais versátil do jogo.",
+  "advantages": [
+    { "icon": "⚔", "title": "Royal Knight no Feudal Age", "description": "Royal Knights têm maior dano e velocidade de ataque que cavalaria padrão. Dominant no Feudal Age e devastadores no Castle." },
+    { "icon": "💰", "title": "Descontos em tecnologias", "description": "Blacksmith e pesquisas econômicas custam menos ouro. Permite upgrades mais cedo que o oponente, criando vantagem sustentada." },
+    { "icon": "📦", "title": "Guild Hall e bônus de mercado", "description": "Comércio extremamente eficiente com bônus exclusivos. Permite gerar ouro passivamente enquanto foca aldeões em outros recursos." }
+  ],
+  "builds": [
+    {
+      "name": "Royal Knight Feudal Rush",
+      "difficulty": "Iniciante",
+      "steps": "8 aldeões → comida · 4 aldeões → ouro · Avançar Feudal com 18 pop · Royal Knights imediatos (2–3 grupos) · Harass agressivo nos aldeões · Transição para Castle enquanto pressiona",
+      "goal": "Dominar o Feudal com Royal Knights, a cavalaria mais forte desta fase do jogo"
+    },
+    {
+      "name": "Fast Castle Eco Boom",
+      "difficulty": "Intermediário",
+      "steps": "Eco máxima no Feudal sem militar · Guild Hall Landmark · Castle rápido com comida e ouro acumulados · Cavalaria pesada + upgrades prioritários com descontos · Timing attack decisivo no Castle Age",
+      "goal": "Aproveitar descontos tecnológicos para chegar ao Castle Age com vantagem econômica clara"
+    },
+    {
+      "name": "Trade + Imperial Flood",
+      "difficulty": "Avançado",
+      "steps": "Eco robusta Feudal/Castle · Estabelecer rota de comércio com Guild Hall · Imperial Age com ouro abundante · Flood de Cavaleiros Pesados + Canhões · Pressão implacável em múltiplos flancos",
+      "goal": "Domínio econômico no longo prazo com ouro de comércio financiando exército superior no Imperial"
+    }
+  ],
+  "strategies": [
+    { "name": "Cavalaria como ameaça constante", "description": "Royal Knights devem estar sempre na área inimiga, ameaçando aldeões. Mesmo que não matem nada, o inimigo é forçado a manter exército em casa, parando de expandir." },
+    { "name": "Upgrade antecipado com descontos", "description": "Sempre pesquise upgrades antes do oponente. Com descontos no Blacksmith, você terá unidades tech-up mais baratas e cedo, criando vantagem de poder de combate." },
+    { "name": "Flanqueamento em dois grupos", "description": "Divida a cavalaria em dois grupos atacando lados opostos. Com a velocidade dos Royal Knights, o oponente não consegue proteger tudo simultaneamente." }
+  ],
+  "terrain": {
+    "favorable": [
+      { "icon": "🌾", "name": "Mapas abertos e largos", "description": "Cavalaria precisa de espaço para manobras. Mapas abertos permitem flanqueamentos amplos e perseguição eficaz." },
+      { "icon": "🛤", "name": "Mapas com rotas de comércio longas", "description": "Quanto mais longa a rota de comércio, mais ouro por viagem. Franceses se beneficiam enormemente de mapas com distâncias comerciais grandes." }
+    ],
+    "unfavorable": [
+      { "icon": "🌲", "name": "Floresta densa com chokes", "description": "Cavalaria é ineficaz em terreno fechado. Perde muito do diferencial de velocidade e flanqueamento." },
+      { "icon": "🏰", "name": "Mapas com muitas torres e muralhas", "description": "Defesas fixas contra-atacam cavalaria. Adversários que turtleiam bem frustram a estratégia de pressão francesa." }
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "delhi",
+  "name": "Sultanato de Delhi",
+  "icon": "🕌",
+  "region": "Sul da Ásia",
+  "era": "Séc. XIII–XVI",
+  "tier": "B",
+  "type": "Base",
+  "playstyle": ["Elefantes", "Pesquisas gratuitas", "Defesa"],
+  "stats": { "attack": 80, "eco": 88, "defense": 85 },
+  "history": "O Sultanato de Delhi dominou o norte da Índia por mais de três séculos, repelindo múltiplas invasões mongóis e tornando-se um dos impérios mais ricos da Ásia. Sua força residia nos elefantes de guerra, nas redes de mesquitas que integravam estudiosos e guerreiros, e numa burocracia avançada. Em AoE4, o Sultanato tem uma mecânica única: todas as pesquisas tecnológicas são gratuitas, mas levam mais tempo — delegadas a Scholars (estudiosos) nas Mesquitas, que aceleram dramaticamente a velocidade de pesquisa.",
+  "advantages": [
+    { "icon": "📚", "title": "Tecnologias gratuitas com Scholars", "description": "Todas as pesquisas custam 0 recursos. Com Scholars nas Mesquitas acelerando, você pode ter o tech tree completo sem gastar um único recurso extra." },
+    { "icon": "🐘", "title": "Elefantes de guerra únicos", "description": "Tower Elephants e War Elephants são as unidades mais tankudas do jogo. Um elefante totalmente upgradado pode sozinho destruir grupos de inimigos." },
+    { "icon": "🕌", "title": "Rede de Mesquitas", "description": "Cada Mesquita com Scholars acelera pesquisas em toda a civ. Construir Mesquitas em pontos estratégicos do mapa cria uma rede de bônus global." }
+  ],
+  "builds": [
+    {
+      "name": "Scholar Boom + Defesa",
+      "difficulty": "Iniciante",
+      "steps": "Aldeia inicial · Mesquita imediata + Scholar · Máximo de aldeões · Pesquisas gratuitas em fila · Castle Age defensivo · Elefantes em produção no Castle · Contraataque quando inimigo atacar",
+      "goal": "Crescer com pesquisas gratuitas enquanto se defende, criar elefantes no Castle para dominar"
+    },
+    {
+      "name": "Tower Elephant Rush",
+      "difficulty": "Intermediário",
+      "steps": "3 Scholars nas Mesquitas acelerando pesquisas · Fast Castle · Tower Elephants imediatos · Micro de elefantes para evitar Counter Spearmen · Suporte de arqueiros atrás dos elefantes",
+      "goal": "Usar Tower Elephants para avançar no mapa e destruir a base inimiga com proteção de flechas da torre"
+    },
+    {
+      "name": "Full Tech Tree Imperial",
+      "difficulty": "Avançado",
+      "steps": "Scholar em cada Mesquita em todo o mapa · Todas as pesquisas em fila permanente · Castle defensivo enquanto pesquisa · Imperial com tech tree completo sem custo · Exército totalmente upgradado esmagando o oponente",
+      "goal": "Chegar ao Imperial com TODAS as tecnologias pesquisadas — vantagem de poder esmagadora"
+    }
+  ],
+  "strategies": [
+    { "name": "Maximizar Scholars nas Mesquitas", "description": "Cada Scholar em uma Mesquita acelera pesquisas globalmente. Construa Mesquitas e encha-as de Scholars o mais rápido possível — é sua maior vantagem competitiva." },
+    { "name": "Elefantes com cobertura de arqueiros", "description": "Elefantes perdem para Spearmen em números. Sempre avance com arqueiros atrás dos elefantes para eliminar spearmen antes que engajem os elefantes." },
+    { "name": "Defesa ativa enquanto pesquisa", "description": "As pesquisas demoram mais sem Scholars suficientes. Defenda-se nos primeiros Ages enquanto acumula Scholars e pesquisas, para dominar com tech superior no Castle/Imperial." }
+  ],
+  "terrain": {
+    "favorable": [
+      { "icon": "🌿", "name": "Mapas com muitas Relíquias/pontos sagrados", "description": "Mesquitas próximas a pontos de controle do mapa maximizam o raio de influência dos Scholars." },
+      { "icon": "🏰", "name": "Terreno defensivo com chokes", "description": "Precisa de tempo para pesquisar tecnologias. Chokes naturais facilitam a defesa enquanto o tech tree avança." }
+    ],
+    "unfavorable": [
+      { "icon": "🏇", "name": "Contra rush muito agressivo no Feudal", "description": "Antes de ter elefantes e pesquisas completas, o Sultanato é vulnerável a pressão muito precoce." },
+      { "icon": "⚡", "name": "Mapas que favorecem partidas curtas", "description": "O poder do Sultanato cresce com o tempo. Partidas que terminam antes do Castle/Imperial não permitem que o tech tree gratuito brilhe." }
+    ]
+  }
+}

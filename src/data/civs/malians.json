@@ -1,0 +1,52 @@
+{
+  "id": "malians",
+  "name": "Malianos",
+  "icon": "🌞",
+  "region": "África Ocidental",
+  "era": "Séc. XIII–XVII",
+  "tier": "A",
+  "type": "DLC",
+  "playstyle": ["Ouro", "Donso", "Agressivo"],
+  "stats": { "attack": 85, "eco": 88, "defense": 72 },
+  "history": "O Império do Mali foi o maior e mais rico do seu tempo, controlando os campos de ouro e sal do Sahel. Mansa Musa, seu rei mais famoso, fez uma peregrinação a Meca em 1324 com tanto ouro que causou inflação no Egito e no Oriente Médio. Em AoE4, os Malianos têm acesso ao ouro sem precisar de minas — suas únicas unidades exclusivas como o Donso (caçador-guerreiro) e o Musofadi Warrior são extremamente eficientes. Seu ouro flui passivamente de depósitos de pó de ouro únicos.",
+  "advantages": [
+    { "icon": "💛", "title": "Musofadi Warrior exclusivo", "description": "Unidade de infantaria que aplica veneno nas unidades inimigas após o combate. Dano ao longo do tempo que se acumula em batalhas prolongadas." },
+    { "icon": "🏹", "title": "Donso — caçador-guerreiro", "description": "Donso é uma unidade barata que caça E luta. Ganha experiência com cada animal morto, tornando-se mais forte ao longo da partida." },
+    { "icon": "⛏", "title": "Pit Mines — ouro passivo", "description": "Pit Mines geram ouro lentamente sem aldeos minerando ativamente. Renda passiva que se acumula enquanto você foca em militar." }
+  ],
+  "builds": [
+    {
+      "name": "Donso Early Aggression",
+      "difficulty": "Iniciante",
+      "steps": "Donso imediatos (caçam e lutam) · Caça para acelerar o Donso · Rush rápido com Donsos experientes · Pressão antes do Feudal do oponente · Pit Mines para ouro passivo enquanto pressiona",
+      "goal": "Donso baratos que ficam mais fortes com caça — pressão precoce com custo baixo"
+    },
+    {
+      "name": "Musofadi + Pit Mine Eco",
+      "difficulty": "Intermediário",
+      "steps": "Pit Mines cedo para renda de ouro · Fast Castle · Musofadi Warriors em produção · Push com Musofadi envenenando as tropas inimigas · Ouro das Pit Mines financia produção constante",
+      "goal": "Usar o dano de veneno dos Musofadi para vencer batalhas prolongadas onde o inimigo perdura"
+    },
+    {
+      "name": "Trade + Ouro Imperial",
+      "difficulty": "Avançado",
+      "steps": "Pit Mines em todos os pontos de ouro · Comércio estabelecido · Imperial com riqueza extrema · Mix de Musofadi + cavalaria + siege · Overwhelm com volume de recursos",
+      "goal": "Domínio econômico pelo acúmulo de ouro passivo — vencer pela abundância de recursos no Imperial"
+    }
+  ],
+  "strategies": [
+    { "name": "Pit Mines em posições estratégicas", "description": "Coloque Pit Mines em pontos de ouro do mapa antes do oponente. Mesmo que minúsculas individualmente, várias Pit Mines acumulam ouro significativo ao longo da partida." },
+    { "name": "Donso como scout e guerreiro", "description": "Donso é único — caça E luta. Use-os para esclarecer o mapa, coletar caça e aplicar pressão precoce. Cada animal morto os fortalece, então nunca deixe-os parados." },
+    { "name": "Veneno como counter de unidades tankudas", "description": "Musofadi Warriors são especialmente eficazes contra unidades com muita vida (elefantes, Man-at-Arms upgradados). O veneno ignora parcialmente a armadura e se acumula." }
+  ],
+  "terrain": {
+    "favorable": [
+      { "icon": "🏜", "name": "Mapas com muito ouro no mapa", "description": "Mais pontos de ouro = mais posições para Pit Mines. Maximiza a renda passiva que é o diferencial econômico dos Malianos." },
+      { "icon": "🦌", "name": "Mapas com caça abundante", "description": "Donso ficam mais fortes com cada animal morto. Alta densidade de caça acelera o poder do Donso." }
+    ],
+    "unfavorable": [
+      { "icon": "🌊", "name": "Mapas com muita água", "description": "Malianos não têm naval particularmente forte. Perder controle da água isola zonas de ouro e caça." },
+      { "icon": "⚡", "name": "Contra rush antes das Pit Mines estarem ativas", "description": "Se pressionados antes de estabelecer a renda passiva, os Malianos ficam com eco abaixo da média." }
+    ]
+  }
+}

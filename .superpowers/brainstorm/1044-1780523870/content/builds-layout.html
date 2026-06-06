@@ -1,0 +1,292 @@
+<style>
+  :root {
+    --bg: #0f172a;
+    --surface: #1e293b;
+    --surface2: #263447;
+    --border: #334155;
+    --accent: #3b82f6;
+    --accent2: #60a5fa;
+    --gold: #f59e0b;
+    --green: #10b981;
+    --red: #ef4444;
+    --purple: #8b5cf6;
+    --text: #e2e8f0;
+    --sub: #94a3b8;
+    --diff-ini: #065f46;
+    --diff-int: #1d4ed8;
+    --diff-avd: #7c3aed;
+  }
+
+  body { background: var(--bg); color: var(--text); font-family: 'Segoe UI', sans-serif; }
+
+  h2 { color: var(--text); font-size: 1.1rem; margin-bottom: 4px; }
+  .subtitle { color: var(--sub); font-size: 0.85rem; margin-bottom: 20px; }
+
+  .cards { display: flex; flex-direction: column; gap: 16px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; cursor: pointer; transition: border-color 0.2s, transform 0.1s; }
+  .card:hover { border-color: var(--accent); transform: translateY(-1px); }
+  .card.selected { border-color: var(--accent); box-shadow: 0 0 0 2px rgba(59,130,246,0.3); }
+  .card-header { background: var(--surface2); padding: 12px 16px; display: flex; align-items: center; gap: 12px; border-bottom: 1px solid var(--border); }
+  .card-label { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.1em; color: var(--accent); text-transform: uppercase; background: rgba(59,130,246,0.15); padding: 3px 10px; border-radius: 20px; }
+  .card-body { padding: 14px 16px; }
+
+  /* ---- OPTION A: Rich Expanded Card ---- */
+  .opt-a-build { background: var(--surface2); border-radius: 10px; border: 1px solid var(--border); margin-bottom: 10px; overflow: hidden; }
+  .opt-a-head { display: flex; align-items: center; gap: 10px; padding: 10px 14px; }
+  .build-num-a { width: 26px; height: 26px; background: var(--accent); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 0.8rem; flex-shrink: 0; }
+  .build-name-a { font-weight: 700; font-size: 0.9rem; flex: 1; }
+  .diff-badge { font-size: 0.65rem; font-weight: 700; padding: 2px 8px; border-radius: 20px; text-transform: uppercase; letter-spacing: 0.05em; }
+  .diff-ini { background: var(--diff-ini); color: #6ee7b7; }
+  .diff-int { background: var(--diff-int); color: #93c5fd; }
+  .diff-avd { background: var(--diff-avd); color: #c4b5fd; }
+  .opt-a-body { padding: 0 14px 12px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .timeline-bar { background: var(--bg); border-radius: 8px; padding: 8px 10px; }
+  .tl-label { font-size: 0.65rem; color: var(--sub); text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 6px; }
+  .tl-ages { display: flex; gap: 4px; }
+  .age-node { flex: 1; text-align: center; font-size: 0.62rem; font-weight: 600; padding: 4px 2px; border-radius: 4px; }
+  .age-dark { background: #374151; color: #9ca3af; }
+  .age-feudal { background: #78350f; color: #fde68a; }
+  .age-castle { background: #1e3a5f; color: #93c5fd; }
+  .age-imperial { background: #3b1a6b; color: #c4b5fd; }
+  .age-active { outline: 2px solid var(--gold); }
+  .info-block { background: var(--bg); border-radius: 8px; padding: 8px 10px; }
+  .ib-label { font-size: 0.65rem; color: var(--sub); text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 5px; }
+  .ib-text { font-size: 0.72rem; color: var(--text); line-height: 1.4; }
+  .resources-row { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 5px; }
+  .res-chip { font-size: 0.65rem; padding: 2px 7px; border-radius: 20px; font-weight: 600; }
+  .res-food { background: rgba(16,185,129,0.15); color: #6ee7b7; border: 1px solid rgba(16,185,129,0.3); }
+  .res-wood { background: rgba(245,158,11,0.15); color: #fde68a; border: 1px solid rgba(245,158,11,0.3); }
+  .res-gold { background: rgba(251,191,36,0.15); color: #fcd34d; border: 1px solid rgba(251,191,36,0.3); }
+  .res-stone { background: rgba(148,163,184,0.15); color: #cbd5e1; border: 1px solid rgba(148,163,184,0.3); }
+  .goal-bar-a { margin: 0 14px 12px; background: rgba(59,130,246,0.1); border: 1px solid rgba(59,130,246,0.25); border-radius: 6px; padding: 7px 10px; font-size: 0.72rem; color: var(--accent2); }
+  .counter-row { display: flex; gap: 6px; }
+  .counter-chip { font-size: 0.62rem; padding: 2px 7px; border-radius: 4px; }
+  .ctr-beats { background: rgba(16,185,129,0.15); color: #6ee7b7; border: 1px solid rgba(16,185,129,0.25); }
+  .ctr-weak { background: rgba(239,68,68,0.15); color: #fca5a5; border: 1px solid rgba(239,68,68,0.25); }
+
+  /* ---- OPTION B: Tabbed Step-by-Step ---- */
+  .tabs { display: flex; gap: 4px; margin-bottom: 10px; }
+  .tab { flex: 1; text-align: center; padding: 7px; border-radius: 6px; font-size: 0.75rem; font-weight: 600; background: var(--surface2); border: 1px solid var(--border); cursor: pointer; color: var(--sub); }
+  .tab.active { background: var(--accent); color: white; border-color: var(--accent); }
+  .steps-list { background: var(--bg); border-radius: 8px; padding: 10px; margin-bottom: 8px; }
+  .step-item { display: flex; gap: 10px; padding: 5px 0; border-bottom: 1px solid var(--border); }
+  .step-item:last-child { border-bottom: none; }
+  .step-time { font-size: 0.65rem; color: var(--gold); font-weight: 700; width: 40px; flex-shrink: 0; font-family: monospace; }
+  .step-desc { font-size: 0.72rem; color: var(--text); line-height: 1.35; }
+  .step-pop { font-size: 0.62rem; color: var(--sub); font-family: monospace; }
+  .match-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+  .match-col { background: var(--bg); border-radius: 8px; padding: 8px 10px; }
+  .match-title { font-size: 0.65rem; font-weight: 700; margin-bottom: 5px; text-transform: uppercase; letter-spacing: 0.08em; }
+  .match-good { color: var(--green); }
+  .match-bad { color: var(--red); }
+  .match-item { font-size: 0.68rem; color: var(--sub); padding: 2px 0; }
+
+  /* ---- OPTION C: Dashboard Overview ---- */
+  .build-row { display: flex; gap: 8px; align-items: stretch; margin-bottom: 8px; padding-bottom: 8px; border-bottom: 1px solid var(--border); }
+  .build-row:last-child { border-bottom: none; margin-bottom: 0; }
+  .build-num-c { width: 32px; height: 32px; background: linear-gradient(135deg, var(--accent), var(--purple)); border-radius: 8px; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 0.9rem; flex-shrink: 0; }
+  .build-col { flex: 1; }
+  .build-title-c { font-weight: 700; font-size: 0.85rem; margin-bottom: 3px; }
+  .build-meta { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+  .timing-badge { font-size: 0.62rem; color: var(--gold); font-family: monospace; background: rgba(245,158,11,0.1); padding: 2px 6px; border-radius: 4px; border: 1px solid rgba(245,158,11,0.2); }
+  .unit-icons { display: flex; gap: 4px; }
+  .unit-icon { font-size: 1rem; }
+  .build-strat { font-size: 0.68rem; color: var(--sub); line-height: 1.4; margin-top: 4px; }
+  .build-expand-hint { font-size: 0.62rem; color: var(--accent); margin-top: 4px; }
+  .power-bar { height: 4px; background: var(--border); border-radius: 2px; margin-top: 6px; overflow: hidden; }
+  .power-fill { height: 100%; border-radius: 2px; background: linear-gradient(90deg, var(--accent), var(--purple)); }
+
+  /* Shared */
+  .mock-section-title { font-size: 0.7rem; color: var(--sub); text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }
+  .mock-section-title::after { content: ''; flex: 1; height: 1px; background: var(--border); }
+</style>
+
+<h2>Como você quer apresentar os Top 3 Builds?</h2>
+<p class="subtitle">Escolha o estilo de layout que melhor comunica as estratégias de cada build.</p>
+
+<div class="cards">
+
+  <!-- OPÇÃO A -->
+  <div class="card" data-choice="a" onclick="toggleSelect(this)">
+    <div class="card-header">
+      <div class="letter">A</div>
+      <div class="card-label">Cards Ricos Expandidos</div>
+    </div>
+    <div class="card-body">
+      <p class="mock-section-title">⚡ Top 3 Builds Order — Mongóis</p>
+
+      <!-- Build 1 preview -->
+      <div class="opt-a-build">
+        <div class="opt-a-head">
+          <div class="build-num-a">1</div>
+          <div class="build-name-a">Mangudai Rush Feudal</div>
+          <span class="diff-badge diff-int">Intermediário</span>
+        </div>
+        <div class="opt-a-body">
+          <div class="timeline-bar">
+            <div class="tl-label">📅 Progressão de Idade</div>
+            <div class="tl-ages">
+              <div class="age-node age-dark">Dark</div>
+              <div class="age-node age-feudal age-active">Feudal ⚡</div>
+              <div class="age-node age-castle" style="opacity:0.4">Castle</div>
+              <div class="age-node age-imperial" style="opacity:0.3">Imperial</div>
+            </div>
+          </div>
+          <div class="info-block">
+            <div class="ib-label">🏗️ Foco de Recursos</div>
+            <div class="resources-row">
+              <span class="res-chip res-food">🌾 Comida</span>
+              <span class="res-chip res-gold">💰 Ouro</span>
+            </div>
+            <div class="ib-text" style="margin-top:6px">Pop 22 → Feudal em ~4:30</div>
+          </div>
+          <div class="info-block">
+            <div class="ib-label">⚔️ Composição</div>
+            <div class="ib-text">Mangudai + Spearknight</div>
+            <div class="resources-row" style="margin-top:4px">
+              <span class="res-chip res-wood">🐎 Cavalo</span>
+              <span class="res-chip res-gold">🏹 Arco</span>
+            </div>
+          </div>
+          <div class="info-block">
+            <div class="ib-label">🎯 Janela de Ação</div>
+            <div class="ib-text">Pressão intensa 5:00–10:00 min</div>
+            <div class="counter-row" style="margin-top:5px">
+              <span class="counter-chip ctr-beats">✓ Eco passiva</span>
+              <span class="counter-chip ctr-weak">✗ Muralhas</span>
+            </div>
+          </div>
+        </div>
+        <div class="goal-bar-a">🎯 Objetivo: Destruir a economia antes do Castle Age</div>
+      </div>
+      <p style="font-size:0.68rem; color:var(--sub); text-align:center">+ 2 builds abaixo com mesmo nível de detalhe</p>
+    </div>
+  </div>
+
+  <!-- OPÇÃO B -->
+  <div class="card" data-choice="b" onclick="toggleSelect(this)">
+    <div class="card-header">
+      <div class="letter">B</div>
+      <div class="card-label">Passo-a-Passo com Timing</div>
+    </div>
+    <div class="card-body">
+      <p class="mock-section-title">⚡ Top 3 Builds — Ingleses</p>
+
+      <div class="tabs">
+        <div class="tab active">1 · Longbow Rush</div>
+        <div class="tab">2 · Fast Castle</div>
+        <div class="tab">3 · Tower Rush</div>
+      </div>
+
+      <div class="steps-list">
+        <div class="tl-label" style="margin-bottom:8px">📋 Sequência de Construção</div>
+        <div class="step-item">
+          <span class="step-time">0:00</span>
+          <div>
+            <div class="step-desc">6 aldeões → Comida (ovelhas)</div>
+            <div class="step-pop">👥 Pop: 6/12</div>
+          </div>
+        </div>
+        <div class="step-item">
+          <span class="step-time">0:45</span>
+          <div>
+            <div class="step-desc">Construir Casa + Fazenda cedo</div>
+            <div class="step-pop">👥 Pop: 8/12</div>
+          </div>
+        </div>
+        <div class="step-item">
+          <span class="step-time">2:10</span>
+          <div>
+            <div class="step-desc">4 aldeões → Madeira | Avançar Feudal</div>
+            <div class="step-pop">👥 Pop: 13/20</div>
+          </div>
+        </div>
+        <div class="step-item">
+          <span class="step-time">4:30</span>
+          <div>
+            <div class="step-desc">⚡ Idade Feudal → Arqueria imediata</div>
+            <div class="step-pop">🏹 Treinar Longbow</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="match-grid">
+        <div class="match-col">
+          <div class="match-title match-good">✓ Bom Contra</div>
+          <div class="match-item">Civilizações lentas</div>
+          <div class="match-item">Eco passiva</div>
+          <div class="match-item">Defesa descentralizada</div>
+        </div>
+        <div class="match-col">
+          <div class="match-title match-bad">✗ Fraco Contra</div>
+          <div class="match-item">Man-at-Arms rush</div>
+          <div class="match-item">Muitas muralhas</div>
+          <div class="match-item">Spear + Eco agressiva</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- OPÇÃO C -->
+  <div class="card" data-choice="c" onclick="toggleSelect(this)">
+    <div class="card-header">
+      <div class="letter">C</div>
+      <div class="card-label">Visão Geral + Drill-Down</div>
+    </div>
+    <div class="card-body">
+      <p class="mock-section-title">⚡ Top 3 Builds — Franceses</p>
+
+      <div class="build-row">
+        <div class="build-num-c">1</div>
+        <div class="build-col">
+          <div style="display:flex; justify-content:space-between; align-items:flex-start">
+            <div class="build-title-c">Royal Knight Feudal Rush</div>
+            <span class="diff-badge diff-avd">Avançado</span>
+          </div>
+          <div class="build-meta">
+            <span class="timing-badge">⏱ Feudal: ~4:00</span>
+            <span class="unit-icons">🐴⚔️</span>
+          </div>
+          <div class="build-strat">Pressão imediata com cavalaria pesada. Foco em ouro + comida desde o Dark Age.</div>
+          <div class="power-bar"><div class="power-fill" style="width:90%"></div></div>
+          <div class="build-expand-hint">▼ Ver passo-a-passo completo</div>
+        </div>
+      </div>
+
+      <div class="build-row">
+        <div class="build-num-c">2</div>
+        <div class="build-col">
+          <div style="display:flex; justify-content:space-between; align-items:flex-start">
+            <div class="build-title-c">Fast Castle + Arbalétriers</div>
+            <span class="diff-badge diff-int">Intermediário</span>
+          </div>
+          <div class="build-meta">
+            <span class="timing-badge">⏱ Castle: ~7:30</span>
+            <span class="unit-icons">🏰🏹</span>
+          </div>
+          <div class="build-strat">Economia segura até o Castle, depois explosão de unidades únicas.</div>
+          <div class="power-bar"><div class="power-fill" style="width:70%"></div></div>
+          <div class="build-expand-hint">▼ Ver passo-a-passo completo</div>
+        </div>
+      </div>
+
+      <div class="build-row">
+        <div class="build-num-c">3</div>
+        <div class="build-col">
+          <div style="display:flex; justify-content:space-between; align-items:flex-start">
+            <div class="build-title-c">Double Monastery Eco</div>
+            <span class="diff-badge diff-ini">Iniciante</span>
+          </div>
+          <div class="build-meta">
+            <span class="timing-badge">⏱ Castle: ~9:00</span>
+            <span class="unit-icons">⛪🌾</span>
+          </div>
+          <div class="build-strat">Foco total em economia com monastérios duplos, turtling e boom seguro.</div>
+          <div class="power-bar"><div class="power-fill" style="width:50%"></div></div>
+          <div class="build-expand-hint">▼ Ver passo-a-passo completo</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
